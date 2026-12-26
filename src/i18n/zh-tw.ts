@@ -8,6 +8,7 @@ export const zhTW: SiteText = {
     skipToContent: '跳到主要內容',
     mainMenu: '主選單',
     install: '加到主畫面',
+    offline: '目前沒有網路。菜單可能不是最新的，地圖和其他網站也打不開。',
     map: '地圖',
     about: '關於',
     language: '語言',

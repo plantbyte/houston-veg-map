@@ -81,9 +81,10 @@ const links = [
       <LanguageMenu />
     </header>
     <main id="content">
+      <p id="offline" class="notice" role="status" hidden>{layout.offline}</p>
       {
         !language.isChecked && (
-          <p class="unchecked">
+          <p class="notice">
             {layout.uncheckedTranslation}{' '}
             <a href={pagePath(ENGLISH, page)} data-keeps-filters="true">
               {layout.toEnglishPage}
@@ -115,6 +116,17 @@ const links = [
     </footer>
   </body>
 </html>
+
+<script>
+  import { languageWithCode } from '../i18n/languages';
+  import { keepOfflineCopy, showWhenOffline } from '../scripts/offline';
+
+  showWhenOffline();
+  keepOfflineCopy(languageWithCode(document.documentElement.lang)).catch((error: unknown) => {
+    // The page works without the copy, and the next visit tries again.
+    console.warn('The offline copy is not up to date:', error);
+  });
+</script>
 
 <style>
   .site-header,
@@ -180,7 +192,7 @@ const links = [
     }
   }
 
-  .unchecked {
+  .notice {
     max-width: none;
     margin-bottom: 0.625rem;
     padding-left: 0.625rem;
@@ -188,7 +200,7 @@ const links = [
     font-size: 0.8125rem;
   }
 
-  .unchecked a,
+  .notice a,
   footer a {
     display: inline-block;
     padding-block: 0.25rem;

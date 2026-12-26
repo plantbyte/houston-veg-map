@@ -8,6 +8,7 @@ export const es: SiteText = {
     skipToContent: 'Ir al contenido',
     mainMenu: 'Principal',
     install: 'Añadir a inicio',
+    offline: 'No tienes conexión. Los menús pueden no estar al día, y los mapas y otros sitios web no se abrirán.',
     map: 'Mapa',
     about: 'Acerca de',
     language: 'Idioma',

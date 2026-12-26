@@ -10,6 +10,7 @@ export const en = {
     skipToContent: 'Skip to content',
     mainMenu: 'Main',
     install: 'Add to home screen',
+    offline: 'You’re offline. Menus may be out of date, and maps and other websites won’t open.',
     map: 'Map',
     about: 'About',
     language: 'Language',

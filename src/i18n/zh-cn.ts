@@ -8,6 +8,7 @@ export const zhCN: SiteText = {
     skipToContent: '跳到主要内容',
     mainMenu: '主菜单',
     install: '添加到主屏幕',
+    offline: '目前没有网络。菜单可能不是最新的，地图和其他网站也打不开。',
     map: '地图',
     about: '关于',
     language: '语言',

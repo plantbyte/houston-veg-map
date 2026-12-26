@@ -223,7 +223,13 @@ Do this on your computer, or ask a coding agent such as Claude Code to follow th
 Open the site in Chrome on Android and tap **Add to home screen** at the bottom. Chrome offers it only after you have
 tapped the page and looked at it for about 30 seconds. You can also open Chrome's menu and choose **Add to Home
 screen**. On an iPhone, use **Share** and **Add to Home Screen** in Safari. The icon opens the site like an app and
-searches around you, so the phone asks for your location the first time. It needs an internet connection.
+searches around you, so the phone asks for your location the first time.
+
+When someone opens the site from the icon, the phone saves every page in their language, about 2 MB. Without internet,
+the list, the search, and the restaurant pages keep working, and only the street map and links to other websites don't.
+Each visit with internet downloads what has changed. The build lists the files
+([`scripts/offline-files.mjs`](scripts/offline-files.mjs)), [`src/scripts/offline.ts`](src/scripts/offline.ts) saves
+them, and [`public/sw.js`](public/sw.js) shows them.
 
 After you change `public/favicon.svg`, run `node scripts/build-icons.mjs` to redraw the phone icons.
 

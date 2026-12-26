@@ -8,6 +8,7 @@ export const vi: SiteText = {
     skipToContent: 'Đến nội dung chính',
     mainMenu: 'Menu chính',
     install: 'Thêm vào màn hình',
+    offline: 'Bạn đang ngoại tuyến. Thực đơn có thể đã cũ, còn bản đồ và các trang web khác sẽ không mở được.',
     map: 'Bản đồ',
     about: 'Giới thiệu',
     language: 'Ngôn ngữ',
