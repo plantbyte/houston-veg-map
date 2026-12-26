@@ -42,6 +42,8 @@ const menuFields = {
   fullyVegetarian: z.boolean().default(false),
   /** True only if no dish has onion, garlic, or the like, which many Buddhists avoid. */
   noAlliums: z.boolean().default(false),
+  /** The last year it took part in Houston Restaurant Weeks. List no dish from its event menu, which has ended. */
+  restaurantWeeks: z.number().int().min(2003).optional(),
   lastChecked: z.date(),
   dishes,
   watchOutFor: z.array(z.string()).default([]),

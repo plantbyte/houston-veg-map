@@ -91,6 +91,7 @@ export const zhCN: SiteText = {
       'Google 目前没有在这里显示照片，可能是为了让网站保持免费而设的每日上限已经用完。上面的链接仍然可以在 Google 地图看照片。',
     chainNote: '连锁店，各分店菜单大致相同',
     watchOutFor: '注意',
+    restaurantWeeks: (year) => `曾参加 Houston Restaurant Weeks ${year}（休斯敦餐厅周）`,
     goodToKnow: '小提示',
     sources: '资料来源',
     lastChecked: (date) => `最后确认日期：${date}。`,

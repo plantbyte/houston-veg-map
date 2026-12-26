@@ -97,6 +97,7 @@ export const vi: SiteText = {
       'Hiện Google không hiển thị ảnh ở đây. Có thể giới hạn hằng ngày giúp trang web này miễn phí đã hết. Liên kết ở trên vẫn mở ảnh trong Google Maps.',
     chainNote: 'Chuỗi quán có thực đơn gần như giống nhau ở mọi nơi',
     watchOutFor: 'Lưu ý',
+    restaurantWeeks: (year) => `Đã tham gia Houston Restaurant Weeks ${year}`,
     goodToKnow: 'Nên biết',
     sources: 'Nguồn thông tin',
     lastChecked: (date) => `Kiểm tra lần cuối: ${date}.`,

@@ -46,6 +46,12 @@ The number lives in [`src/lib/friendly.ts`](src/lib/friendly.ts) as `MIN_OPTIONS
 don't allow storing its price level. Leave the line out when you don't know the price. The
 price filter then leaves the place out.
 
+## Houston Restaurant Weeks
+
+`restaurantWeeks` is the last year a place took part in the event. Its page then says so, and nothing else changes: the
+label and the number of mains only look at the regular menu. Don't list a dish from an event menu, because those menus
+end with the event.
+
 ## Run it on your computer
 
 You need [Node.js](https://nodejs.org) 22.23.4 or newer.

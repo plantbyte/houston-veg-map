@@ -3,6 +3,7 @@ name: Fadi's Mediterranean Grill
 cuisine: [Mediterranean]
 price: $$
 intro: A Houston-area chain where six vegetable sides make a meal, and there is falafel three ways.
+restaurantWeeks: 2026
 lastChecked: 2026-12-25
 dishes:
   - name: Vegetarian plate with 6 sides

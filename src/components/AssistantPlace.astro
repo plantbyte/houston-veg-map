@@ -46,6 +46,7 @@ function describeDish({ name, course, diet, recommended, choices, ask }: Dish): 
   }
   <p>{describePlace(data, en)}. {summarizeMains(data, en)}. {data.intro}</p>
   {data.noAlliums && <p>{en.dishes.noAlliums}</p>}
+  {data.restaurantWeeks && <p>{en.place.restaurantWeeks(data.restaurantWeeks)}.</p>}
   {data.price && <p>Price: {explainPrice(data.price, en)}</p>}
   {
     confirmed.length > 0 && (

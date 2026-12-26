@@ -14,6 +14,7 @@ location: { lat: 29.7409, lng: -95.3913 }   # from openstreetmap.org, not Google
 # googlePlaceId: ChIJ...      # optional; shows its photos from Google, see the README
 fullyVegetarian: false        # true only if the whole menu is vegetarian
 # noAlliums: true             # only if no dish at all has onion, garlic, or the like (五辛)
+# restaurantWeeks: 2026       # optional; the last year it took part in Houston Restaurant Weeks
 lastChecked: 2026-12-25       # the day you checked the menu
 dishes:
   - name: Dish name

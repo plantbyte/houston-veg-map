@@ -94,6 +94,7 @@ export const en = {
       'Google isn’t showing photos here right now. The daily limit that keeps this site free may be used up. The link above still opens them in Google Maps.',
     chainNote: 'A chain with nearly the same menu everywhere',
     watchOutFor: 'Watch out for',
+    restaurantWeeks: (year: number) => `Took part in Houston Restaurant Weeks ${year}`,
     goodToKnow: 'Good to know',
     sources: 'Where this comes from',
     lastChecked: (date: string) => `Last checked ${date}.`,

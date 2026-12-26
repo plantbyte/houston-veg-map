@@ -9,6 +9,7 @@ intro: An Indian restaurant with vegetarian mains and a separate vegan menu, but
 location: { lat: 30.16053, lng: -95.45589 }
 phone: 936-444-4150
 googlePlaceId: ChIJj3sCCCk3R4YRNrDD3d-s6LQ
+restaurantWeeks: 2026
 lastChecked: 2026-12-25
 dishes:
   - name: Mushroom masala

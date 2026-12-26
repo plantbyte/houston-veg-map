@@ -6,6 +6,7 @@ price: $                      # optional; what a vegetarian main costs: $ under 
 intro: One or two sentences for the list on the home page.
 fullyVegetarian: false        # true only if the whole menu is vegetarian
 # noAlliums: true             # only if no dish at all has onion, garlic, or the like (五辛)
+# restaurantWeeks: 2026       # optional; the last year it took part in Houston Restaurant Weeks
 lastChecked: 2026-12-25       # the day you opened every source below
 dishes:
   - name: Dish name

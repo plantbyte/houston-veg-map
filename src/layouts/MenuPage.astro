@@ -38,6 +38,7 @@ const { Content } = await render(place.original);
       </div>
       <p class={`label label--${verdict}`}>{summarizeMains(data, text)}</p>
       <p class="intro">{data.intro}</p>
+      {data.restaurantWeeks && <p class="quiet">{text.place.restaurantWeeks(data.restaurantWeeks)}</p>}
     </header>
 
     <aside>

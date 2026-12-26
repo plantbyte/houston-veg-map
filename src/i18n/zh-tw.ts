@@ -91,6 +91,7 @@ export const zhTW: SiteText = {
       'Google 目前沒有在這裡顯示照片，可能是為了讓網站保持免費而設的每日上限已經用完。上面的連結仍然可以在 Google 地圖看照片。',
     chainNote: '連鎖店，各分店菜單大致相同',
     watchOutFor: '要小心',
+    restaurantWeeks: (year) => `曾參加 Houston Restaurant Weeks ${year}（休士頓餐廳週）`,
     goodToKnow: '小提醒',
     sources: '資料來源',
     lastChecked: (date) => `最後確認日期：${date}。`,

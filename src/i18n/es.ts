@@ -99,6 +99,7 @@ export const es: SiteText = {
       'Google no muestra fotos aquí en este momento. Es posible que se haya agotado el límite diario que mantiene gratuito este sitio. El enlace de arriba las abre en Google Maps.',
     chainNote: 'Una cadena con casi el mismo menú en todas partes',
     watchOutFor: 'Tenga cuidado con',
+    restaurantWeeks: (year) => `Participó en Houston Restaurant Weeks ${year}`,
     goodToKnow: 'Bueno saber',
     sources: 'De dónde viene esta información',
     lastChecked: (date) => `Última revisión: ${date}.`,
