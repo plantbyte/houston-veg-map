@@ -6,6 +6,7 @@ zip: "77074"
 cuisine: [Indian]
 intro: One vegetarian meal, an unlimited thali, with different dishes every day.
 location: { lat: 29.68919, lng: -95.53140 }
+phone: 713-771-2464
 website: https://www.maharajabhog.com/
 googlePlaceId: ChIJhUBBxpHCQIYRKdty_np45Fs
 fullyVegetarian: true

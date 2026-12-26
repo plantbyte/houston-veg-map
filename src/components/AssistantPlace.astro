@@ -36,7 +36,7 @@ function describeDish({ name, course, diet, recommended, choices, ask }: Dish): 
   {
     isRestaurant(data) ? (
       <p>
-        {formatAddress(data)} ({distance})
+        {formatAddress(data)} ({distance}){data.phone && `. Phone: ${data.phone}`}
       </p>
     ) : (
       <p>

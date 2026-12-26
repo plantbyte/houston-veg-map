@@ -9,6 +9,7 @@ cuisine: [Thai]               # one or more, spelled the same way every time
 price: $                      # optional; what a vegetarian main costs: $ under $15, $$ to $25, $$$ above
 intro: One or two sentences for the top of the page.
 location: { lat: 29.7409, lng: -95.3913 }   # from openstreetmap.org, not Google Maps
+# phone: 713-555-0100         # optional; from the website of the restaurant
 # website: https://example.com
 # googlePlaceId: ChIJ...      # optional; shows its photos from Google, see the README
 fullyVegetarian: false        # true only if the whole menu is vegetarian

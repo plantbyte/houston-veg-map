@@ -7,6 +7,7 @@ cuisine: [Indian]
 price: $
 intro: A fully vegetarian Indian restaurant with thalis, dosas, and Mumbai street food, near Willowbrook.
 location: { lat: 29.93480, lng: -95.58170 }
+phone: 281-955-9878
 website: https://www.madhurammirchmasala.site/
 googlePlaceId: ChIJYexaNO3RQIYRjwhhqNVjMeU
 fullyVegetarian: true

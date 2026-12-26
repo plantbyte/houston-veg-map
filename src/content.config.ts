@@ -62,6 +62,10 @@ const restaurants = defineCollection({
     zip: z.string().regex(/^\d{5}$/, 'Write the zip code as 5 digits in quotes, such as "77006".'),
     area: z.string().optional(),
     location,
+    phone: z
+      .string()
+      .regex(/^\d{3}-\d{3}-\d{4}$/, 'Write the phone number like this: 713-555-0100.')
+      .optional(),
     website: webAddress.optional(),
     googlePlaceId: z.string().min(1).optional(),
   }),

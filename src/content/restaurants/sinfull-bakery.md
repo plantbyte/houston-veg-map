@@ -7,6 +7,7 @@ area: Midtown
 cuisine: [Bakery]
 intro: A fully plant-based bakery that also does savory breakfasts.
 location: { lat: 29.74380, lng: -95.36565 }
+phone: 281-467-0017
 website: https://sinfullbakery.com/
 googlePlaceId: ChIJOQpJLBG_QIYRjEdWsZPdq2k
 fullyVegetarian: true

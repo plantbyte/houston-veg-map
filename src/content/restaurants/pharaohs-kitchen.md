@@ -7,6 +7,7 @@ cuisine: [Mediterranean]
 price: $
 intro: An Egyptian and Greek kitchen that also serves meat, with a vegetarian platter and falafel in several ways.
 location: { lat: 29.92349, lng: -95.60104 }
+phone: 281-653-9293
 website: https://pharaohskitchentx.com/
 googlePlaceId: ChIJv4e8qV3RQIYRAJA1hd-eYaQ
 lastChecked: 2026-12-25

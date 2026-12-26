@@ -7,6 +7,7 @@ area: Midtown
 cuisine: [American]
 intro: Plant-based dinners with a full bar, and no gluten or soy. Open from Wednesday to Sunday.
 location: { lat: 29.73542, lng: -95.38080 }
+phone: 713-974-1111
 website: https://mantrakitchen.com/
 googlePlaceId: ChIJLzgFZk-_QIYR5G65iGHWajk
 fullyVegetarian: true

@@ -7,6 +7,7 @@ cuisine: [American]
 price: $
 intro: A health food store with a deli counter, where every meal is vegan. Closed on Sundays.
 location: { lat: 29.70037, lng: -95.37987 }
+phone: 713-643-2884
 website: https://sunshineshtx.com/
 googlePlaceId: ChIJR0V8J0G-QIYRpUtAJp_8X14
 fullyVegetarian: true

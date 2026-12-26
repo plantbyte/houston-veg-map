@@ -8,6 +8,7 @@ cuisine: [Indian]
 price: $
 intro: A vegetarian Indian restaurant with dosas, curries, and chaat. Closed on Mondays.
 location: { lat: 29.71816, lng: -95.50037 }
+phone: 713-334-5555
 website: https://udipicafeusa.com/
 googlePlaceId: ChIJW6G8ZUrCQIYRhmet36bH0Wk
 fullyVegetarian: true

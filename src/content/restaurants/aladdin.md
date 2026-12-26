@@ -8,6 +8,7 @@ cuisine: [Mediterranean]
 price: $$
 intro: Fill a plate from 19 salads and vegetables without meat, or have the falafel with three of them.
 location: { lat: 29.74487, lng: -95.39107 }
+phone: 713-942-2321
 website: https://aladdinshouston.com/
 googlePlaceId: ChIJ3RBHCWG_QIYRXqlqTIyTIf4
 lastChecked: 2026-12-25

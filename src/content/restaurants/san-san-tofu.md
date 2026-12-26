@@ -8,6 +8,7 @@ cuisine: [Vietnamese]
 price: $
 intro: Vegetarian bánh mì, noodle soups, and a hot bar, open from early morning.
 location: { lat: 29.71056, lng: -95.57092 }
+phone: 281-988-5666
 website: https://sansantofu.kwickmenu.com/
 googlePlaceId: ChIJZaTubC_dQIYRPAtcEZw4SEU
 fullyVegetarian: true

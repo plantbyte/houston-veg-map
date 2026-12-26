@@ -7,6 +7,7 @@ cuisine: [Hot pot, Chinese]
 price: $$$
 intro: All-you-can-eat hot pot where you get your own pot, two vegan broths, and $5 off for vegetarians.
 location: { lat: 29.78957, lng: -95.76683 }
+phone: 832-585-8888
 website: https://www.chochohotpot.com/katy
 googlePlaceId: ChIJISHkhbYnQYYRmWrrqBv5yfY
 lastChecked: 2026-12-25

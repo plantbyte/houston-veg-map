@@ -8,6 +8,7 @@ cuisine: [Vietnamese, Hot pot]
 price: $
 intro: All-vegan Vietnamese food, from rice plates and fried noodles to a hot pot.
 location: { lat: 29.70488, lng: -95.57039 }
+phone: 281-498-7890
 googlePlaceId: ChIJV4kXqjHdQIYRn8f63h5Yq9A
 fullyVegetarian: true
 lastChecked: 2026-12-25

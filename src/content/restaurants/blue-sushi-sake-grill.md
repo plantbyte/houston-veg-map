@@ -7,6 +7,7 @@ area: Heights
 cuisine: [Japanese]
 intro: A sushi bar with a long list of vegan rolls, all marked on the menu.
 location: { lat: 29.78275, lng: -95.40782 }
+phone: 346-816-2583
 website: https://www.bluesushisakegrill.com/
 googlePlaceId: ChIJRZQ4BW3HQIYRl-vrF443qyQ
 lastChecked: 2026-12-25

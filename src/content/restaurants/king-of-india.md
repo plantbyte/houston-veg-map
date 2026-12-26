@@ -6,6 +6,7 @@ zip: "77429"
 cuisine: [Indian]
 intro: An Indian restaurant that also serves meat, with almost 20 vegetarian mains in a section of their own.
 location: { lat: 29.96364, lng: -95.68670 }
+phone: 281-758-5410
 googlePlaceId: ChIJya2AeKzVQIYRn4-RpBdFEtc
 lastChecked: 2026-12-25
 dishes:

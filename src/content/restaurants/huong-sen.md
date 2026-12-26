@@ -8,6 +8,7 @@ cuisine: [Vietnamese, Hot pot]
 price: $
 intro: A vegetarian Vietnamese restaurant known for clay pots and hot pot. Ask about the fish sauce before you order.
 location: { lat: 29.70348, lng: -95.59916 }
+phone: 832-672-4764
 googlePlaceId: ChIJc_wTH57dQIYRlLdjgFDnJOc
 lastChecked: 2026-12-25
 dishes:

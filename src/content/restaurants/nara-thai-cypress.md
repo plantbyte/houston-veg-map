@@ -6,6 +6,7 @@ zip: "77429"
 cuisine: [Thai]
 intro: Thai noodles, curries, and stir-fries that the kitchen makes vegan for $1 more. Say so, because fish sauce is normal here.
 location: { lat: 29.96400, lng: -95.68730 }
+phone: 281-758-1222
 website: https://naradining.com/
 googlePlaceId: ChIJKQtTUb_VQIYR0CPWQHOFQ3M
 lastChecked: 2026-12-25

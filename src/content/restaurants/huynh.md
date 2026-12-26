@@ -8,6 +8,7 @@ cuisine: [Vietnamese]
 price: $
 intro: A Vietnamese restaurant for everyone, with its own menu section for tofu and vegetable dishes.
 location: { lat: 29.75189, lng: -95.35510 }
+phone: 713-224-8964
 website: https://www.huynhrestauranthouston.com/
 googlePlaceId: ChIJgRlKyCG_QIYRj2aexIUYdJw
 lastChecked: 2026-12-25

@@ -7,6 +7,7 @@ cuisine: [Ethiopian]
 price: $$
 intro: Ten vegetarian stews and a sampler that lets you try several. Closed on Mondays.
 location: { lat: 29.71335, lng: -95.50417 }
+phone: 713-334-0000
 website: https://lucyhouston.com/
 googlePlaceId: ChIJFz5zMknCQIYRONmxInOqW4s
 lastChecked: 2026-12-25

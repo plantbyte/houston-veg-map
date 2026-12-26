@@ -6,6 +6,7 @@ zip: "77433"
 cuisine: [Burgers, American]
 intro: A burger bar on the Boardwalk at Towne Lake, with three burgers built on a mushroom and quinoa patty.
 location: { lat: 29.92286, lng: -95.68640 }
+phone: 281-251-2337
 website: https://www.hopdoddy.com/locations/cypress
 googlePlaceId: ChIJdeGnYp3XQIYRrPVt9KmvH5w
 lastChecked: 2026-12-25

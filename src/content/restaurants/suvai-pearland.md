@@ -7,6 +7,7 @@ cuisine: [Indian]
 price: $$
 intro: A South Indian restaurant in Pearland, with fifteen vegetarian curries in a menu section of their own.
 location: { lat: 29.55692, lng: -95.36743 }
+phone: 281-917-2005
 website: https://suvaitx.com/
 googlePlaceId: ChIJS3PDWxGTQIYR71nY0SrNFbs
 lastChecked: 2026-12-25

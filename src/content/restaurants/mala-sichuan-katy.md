@@ -6,6 +6,7 @@ zip: "77449"
 cuisine: [Chinese]
 intro: Spicy Sichuan food, including a vegan mapo tofu and dan dan noodles without pork if you ask.
 location: { lat: 29.79251, lng: -95.77298 }
+phone: 281-665-3300
 website: https://www.malasichuan.com/katy
 googlePlaceId: ChIJVVVVBf0mQYYRpJgAMQX960k
 lastChecked: 2026-12-25

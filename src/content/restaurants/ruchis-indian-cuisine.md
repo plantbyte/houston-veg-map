@@ -7,6 +7,7 @@ cuisine: [Indian]
 price: $
 intro: A small Indian restaurant that also serves meat, with a section of vegetarian mains and several kinds of chaat.
 location: { lat: 29.83214, lng: -95.55464 }
+phone: 713-466-5544
 website: https://ruchisindiancuisine.pages.dev/
 googlePlaceId: ChIJ4Q-qblrFQIYRU0lHScZKYNA
 lastChecked: 2026-12-25

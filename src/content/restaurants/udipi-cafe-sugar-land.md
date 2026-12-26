@@ -7,6 +7,7 @@ cuisine: [Indian]
 price: $
 intro: Vegetarian dosas, curries, and chaat in Sugar Land. Closed on Mondays.
 location: { lat: 29.59309, lng: -95.60455 }
+phone: 281-313-2700
 website: https://udipicafeusa.com/
 googlePlaceId: ChIJbRfCSqjnQIYR20KT2w4Q4Jk
 fullyVegetarian: true

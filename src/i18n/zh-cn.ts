@@ -78,6 +78,7 @@ export const zhCN: SiteText = {
 
   place: {
     directions: '路线',
+    call: (phone) => `电话 ${phone}`,
     photosAndReviews: '照片和点评',
     website: '网站',
     location: '地点',

@@ -8,6 +8,7 @@ cuisine: [Chinese]
 price: $
 intro: Vegan versions of takeout favorites, from General Tso's tofu to dan dan noodles.
 location: { lat: 29.73229, lng: -95.43932 }
+phone: 713-621-9488
 website: https://trendyhouston.com/
 googlePlaceId: ChIJbeIqLT3BQIYR9muobDKOI3U
 fullyVegetarian: true

@@ -7,6 +7,7 @@ cuisine: [Mediterranean]
 price: $
 intro: A Lebanese restaurant that also serves meat, and marks vegetarian and vegan dishes on its menu.
 location: { lat: 29.87971, lng: -95.68409 }
+phone: 832-969-9090
 website: https://arabiscaus.com/
 googlePlaceId: ChIJPVpLzLXXQIYRhvKMhzbIb0o
 lastChecked: 2026-12-25

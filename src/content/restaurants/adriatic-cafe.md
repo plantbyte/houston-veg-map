@@ -7,6 +7,7 @@ cuisine: [Italian, Pizza]
 price: $$
 intro: An Italian restaurant with plenty of pasta and pizza without meat. Ask about the marinara sauce.
 location: { lat: 29.89035, lng: -95.58195 }
+phone: 713-983-6565
 website: https://www.adriaticcafe.com/jersey-village/
 googlePlaceId: ChIJrTrDbzjQQIYR30MxoR1ZCN0
 lastChecked: 2026-12-25

@@ -7,6 +7,7 @@ cuisine: [Mediterranean]
 price: $
 intro: A Lebanese counter that also serves meat, with a big vegetarian platter of dips, falafel, and grape leaves.
 location: { lat: 29.96734, lng: -95.58529 }
+phone: 281-653-9990
 website: https://rajamedfood.com/
 googlePlaceId: ChIJhQd0qsnRQIYRhyuQwJ6FGMs
 lastChecked: 2026-12-25

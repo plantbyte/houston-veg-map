@@ -78,6 +78,7 @@ export const zhTW: SiteText = {
 
   place: {
     directions: '路線',
+    call: (phone) => `電話 ${phone}`,
     photosAndReviews: '照片和評論',
     website: '網站',
     location: '地點',

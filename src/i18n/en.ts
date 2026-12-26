@@ -81,6 +81,7 @@ export const en = {
 
   place: {
     directions: 'Directions',
+    call: (phone: string) => `Call ${phone}`,
     photosAndReviews: 'Photos and reviews',
     website: 'Website',
     location: 'Location',

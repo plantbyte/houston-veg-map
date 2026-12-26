@@ -7,6 +7,7 @@ cuisine: [Mexican]
 price: $$
 intro: A Tex-Mex restaurant with vegetable enchiladas, quesadillas, and fajitas. It costs less at lunch.
 location: { lat: 29.89190, lng: -95.58340 }
+phone: 713-937-6559
 website: https://www.natalitas.com/
 googlePlaceId: ChIJ-czyZTjQQIYRT-AyW9Pwkfo
 lastChecked: 2026-12-25

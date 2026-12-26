@@ -7,6 +7,7 @@ area: Third Ward
 cuisine: [Bakery]
 intro: Vegan cookies and apple crumble that you order online two days ahead and pick up. There is no shop to walk into.
 location: { lat: 29.73485, lng: -95.36578 }
+phone: 281-935-3352
 website: https://www.crumbvilletx.com/
 lastChecked: 2026-12-25
 dishes:

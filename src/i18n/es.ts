@@ -86,6 +86,7 @@ export const es: SiteText = {
 
   place: {
     directions: 'Cómo llegar',
+    call: (phone) => `Llamar al ${phone}`,
     photosAndReviews: 'Fotos y reseñas',
     website: 'Sitio web',
     location: 'Ubicación',

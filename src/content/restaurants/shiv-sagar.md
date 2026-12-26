@@ -8,6 +8,7 @@ cuisine: [Indian]
 price: $
 intro: Vegetarian Indian street food, with a long list of dosas. Open every day.
 location: { lat: 29.71600, lng: -95.50068 }
+phone: 713-977-0150
 website: https://www.shivsagarhouston.com/
 googlePlaceId: ChIJgyM_JUrCQIYRGA7c0XZmlns
 fullyVegetarian: true

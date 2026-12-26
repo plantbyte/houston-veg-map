@@ -8,6 +8,7 @@ cuisine: [Mediterranean, American]
 price: $$
 intro: A fully vegan cafe with falafel, burgers, tacos, and pasta. Open until 11 PM every day.
 location: { lat: 29.74549, lng: -95.45627 }
+phone: 713-505-1044
 website: https://jfvegancafe.com/
 googlePlaceId: ChIJI0kF2PLBQIYR-6_CPZpEvOY
 fullyVegetarian: true

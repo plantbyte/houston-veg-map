@@ -8,6 +8,7 @@ cuisine: [Indian]
 price: $
 intro: A vegetarian buffet without egg, onion, or garlic. On Wednesday, Friday, and Sunday, all of it is vegan.
 location: { lat: 29.81786, lng: -95.42390 }
+phone: 832-831-9951
 website: https://www.govindashou.com/
 googlePlaceId: ChIJFRgIk6fHQIYRZeHiDsexaKM
 fullyVegetarian: true

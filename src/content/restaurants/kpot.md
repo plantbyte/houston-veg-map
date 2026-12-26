@@ -8,6 +8,7 @@ cuisine: [Hot pot, Korean]
 price: $$$
 intro: Build a hot pot from about twenty vegetables, five kinds of tofu, and several noodles. Ask about the broth first.
 location: { lat: 29.70402, lng: -95.56915 }
+phone: 281-741-3890
 website: https://thekpot.com/location/houston-bellaire/
 googlePlaceId: ChIJ3X0LPLbdQIYRLXrLpOxZGVw
 lastChecked: 2026-12-25

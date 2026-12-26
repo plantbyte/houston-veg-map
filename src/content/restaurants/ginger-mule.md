@@ -8,6 +8,7 @@ cuisine: [American]
 price: $$
 intro: A vegan restaurant with a little of everything, from hearts of palm tacos to lasagna.
 location: { lat: 29.80328, lng: -95.40553 }
+phone: 713-876-4768
 website: https://www.thegingermule.com/
 googlePlaceId: ChIJoTAp8-XHQIYRm_BeozeVl28
 fullyVegetarian: true

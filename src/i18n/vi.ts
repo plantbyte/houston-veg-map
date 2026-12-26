@@ -84,6 +84,7 @@ export const vi: SiteText = {
 
   place: {
     directions: 'Chỉ đường',
+    call: (phone) => `Gọi ${phone}`,
     photosAndReviews: 'Ảnh và đánh giá',
     website: 'Trang web',
     location: 'Địa điểm',

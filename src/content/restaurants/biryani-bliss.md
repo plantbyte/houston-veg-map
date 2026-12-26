@@ -7,6 +7,7 @@ cuisine: [Indian]
 price: $
 intro: Call first, because it may be closed for a while. An Indian restaurant with a dozen vegetarian curries in a section of their own.
 location: { lat: 29.89500, lng: -95.71842 }
+phone: 832-653-3236
 website: https://biryaniblisscypress.com/
 googlePlaceId: ChIJJVTHxLbXQIYRTtfx8L-kQj4
 lastChecked: 2026-12-25

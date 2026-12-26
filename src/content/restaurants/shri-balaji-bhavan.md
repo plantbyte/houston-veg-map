@@ -8,6 +8,7 @@ cuisine: [Indian]
 price: $
 intro: A vegetarian South Indian restaurant with thalis, dosas, and plenty of chaat.
 location: { lat: 29.72130, lng: -95.50065 }
+phone: 713-783-1126
 googlePlaceId: ChIJx32TLrXDQIYRD0inq22VMMI
 fullyVegetarian: true
 lastChecked: 2026-12-25

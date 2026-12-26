@@ -6,6 +6,7 @@ zip: "77477"
 cuisine: [Chinese]
 intro: The vegetarian teahouse at Chung Mei Temple. Lunch only, from Tuesday to Sunday.
 location: { lat: 29.64039, lng: -95.55382 }
+phone: 281-495-3100
 website: https://www.houstonbuddhism.org/
 googlePlaceId: ChIJdyghS3DoQIYRMftujmUMH6M
 fullyVegetarian: true

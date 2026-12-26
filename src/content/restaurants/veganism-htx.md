@@ -7,6 +7,7 @@ cuisine: [Sandwiches]
 price: $$
 intro: A vegan food truck that puts fried oyster mushrooms in sandwiches and wraps.
 location: { lat: 30.06264, lng: -95.39326 }
+phone: 281-802-6136
 website: https://www.veganismhtx.com/
 googlePlaceId: ChIJ1Uum4GA1R4YRjAwgThwnpIk
 fullyVegetarian: true

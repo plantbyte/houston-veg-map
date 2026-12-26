@@ -7,6 +7,7 @@ area: Asiatown
 cuisine: [Japanese]
 intro: Several vegan ramens, with a broth made from mushrooms, kelp, and vegetables.
 location: { lat: 29.70261, lng: -95.55280 }
+phone: 713-485-6959
 website: https://mensho.com/location/mensho-houston/
 googlePlaceId: ChIJZYcf5Y_DQIYReOq123q4kX0
 lastChecked: 2026-12-25

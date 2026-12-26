@@ -24,6 +24,7 @@ const text = textIn(languageAt(Astro.params.lang)).place;
   <p slot="address">{formatAddress(data)}</p>
   <Fragment slot="buttons">
     <a class="pill pill--main" href={googleDirectionsUrl(data)}>{text.directions}</a>
+    {data.phone && <a class="pill" href={`tel:+1-${data.phone}`}>{text.call(data.phone)}</a>}
     <a class="pill" href={googleMapsUrl(data)}>{text.photosAndReviews}</a>
     {data.website && <a class="pill" href={data.website}>{text.website}</a>}
   </Fragment>

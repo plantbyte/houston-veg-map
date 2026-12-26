@@ -7,6 +7,7 @@ cuisine: [Chinese, Hot pot]
 price: $
 intro: All-vegan Chinese food, with a choice of three hot pots. Open from Friday to Sunday only.
 location: { lat: 29.57866, lng: -95.58000 }
+phone: 832-539-6912
 website: https://www.vegeegreen.com/
 googlePlaceId: ChIJlZaC_nfnQIYRx3ZMb2cgOE0
 fullyVegetarian: true

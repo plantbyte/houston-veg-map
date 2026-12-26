@@ -7,6 +7,7 @@ cuisine: [Mexican]
 price: $$
 intro: A Tex-Mex restaurant with three vegetarian choices on its weekday lunch menu.
 location: { lat: 29.95566, lng: -95.64927 }
+phone: 281-373-0300
 website: https://lahaciendaonthecreek.com/
 googlePlaceId: ChIJT7S_DAbUQIYR5XXGLH3x0DY
 lastChecked: 2026-12-25

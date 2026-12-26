@@ -7,6 +7,7 @@ cuisine: [Mexican]
 price: $
 intro: A vegan Mexican restaurant in the northwest, with birria, gorditas, and street tacos.
 location: { lat: 29.93640, lng: -95.57917 }
+phone: 281-865-1515
 googlePlaceId: ChIJyf0v1wjRQIYRFPyXWJz49tw
 fullyVegetarian: true
 lastChecked: 2026-12-25

@@ -8,6 +8,7 @@ cuisine: [Ethiopian]
 price: $$
 intro: A dozen vegetarian dishes with their own section on the menu, eaten with a soft flatbread called injera.
 location: { lat: 29.73760, lng: -95.42653 }
+phone: 713-814-5101
 website: https://www.bluenilerestaurant.com/
 googlePlaceId: ChIJV9p3a-XAQIYRQaWkOd5S1k4
 lastChecked: 2026-12-25

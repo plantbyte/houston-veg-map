@@ -8,6 +8,7 @@ cuisine: [American, Sandwiches]
 price: $
 intro: It opened in 1972 as a vegetarian restaurant. It serves meat now, but two burgers and five sandwiches have none.
 location: { lat: 29.73362, lng: -95.41464 }
+phone: 713-526-5460
 website: https://hobbitcafehtx.com/
 googlePlaceId: ChIJ28ljLY3AQIYRIbfNV2mVpys
 lastChecked: 2026-12-25
