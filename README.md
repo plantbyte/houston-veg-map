@@ -218,6 +218,14 @@ Do this on your computer, or ask a coding agent such as Claude Code to follow th
 5. Run `npm run check`, `npm test`, and `npm run build`, and show the owner the changes.
 6. Only the owner decides what to commit and push. `Closes #12` in the commit message closes issue 12.
 
+## On the home screen of a phone
+
+Open the site in Chrome on Android, open the menu, and choose **Add to Home screen**. On an iPhone, use **Share** and
+**Add to Home Screen** in Safari. The icon opens the site like an app and searches around you, so the phone asks for your
+location the first time. It needs an internet connection.
+
+After you change `public/favicon.svg`, run `node scripts/build-icons.mjs` to redraw the phone icons.
+
 ## Where the data comes from
 
 - **Restaurants and dishes:** mostly from menus, restaurant websites, and articles, with links to them on most pages. The

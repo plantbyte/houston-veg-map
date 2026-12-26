@@ -37,19 +37,24 @@ export class MyLocation {
     this.#update(undefined, '');
   }
 
+  locate(): void {
+    this.#isLocating = true;
+    this.#update(undefined, this.#text.list.locating);
+    navigator.geolocation.getCurrentPosition(
+      ({ coords }) => this.#finish({ lat: coords.latitude, lng: coords.longitude }, ''),
+      () => this.#finish(undefined, this.#text.list.noLocation),
+      LOCATION_OPTIONS,
+    );
+    this.#onChange();
+  }
+
   #toggle(): void {
     if (this.#coordinates || this.#isLocating) {
       this.clear();
+      this.#onChange();
     } else {
-      this.#isLocating = true;
-      this.#update(undefined, this.#text.list.locating);
-      navigator.geolocation.getCurrentPosition(
-        ({ coords }) => this.#finish({ lat: coords.latitude, lng: coords.longitude }, ''),
-        () => this.#finish(undefined, this.#text.list.noLocation),
-        LOCATION_OPTIONS,
-      );
+      this.locate();
     }
-    this.#onChange();
   }
 
   #finish(coordinates: Coordinates | undefined, note: string): void {

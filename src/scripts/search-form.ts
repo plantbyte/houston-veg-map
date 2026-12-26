@@ -1,6 +1,7 @@
 import zipCenters from '../data/houston-zips.json';
 import type { SiteText } from '../i18n/en';
 import { readFilters, type Filters } from '../lib/filter';
+import { NEAR_ME } from '../lib/paths';
 import { createSearch, type SearchOutcome } from '../lib/search';
 import { findElement } from './dom';
 import { MyLocation } from './my-location';
@@ -34,11 +35,15 @@ export function startSearch(text: SiteText, showOutcome: (outcome: SearchOutcome
   });
   zipField.addEventListener('input', () => myLocation.clear());
 
-  fillForm(form, new URLSearchParams(location.search));
+  const addressParams = new URLSearchParams(location.search);
+  fillForm(form, addressParams);
   if (zipField.value !== '') {
     myLocation.clear();
   }
   update();
+  if (addressParams.has(NEAR_ME)) {
+    myLocation.locate();
+  }
   connectFilterPanel(form);
 
   form.addEventListener('input', runSearch);
