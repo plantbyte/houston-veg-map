@@ -1,0 +1,52 @@
+---
+import Outcome from '../../components/Outcome.astro';
+import PlaceList from '../../components/PlaceList.astro';
+import SearchForm from '../../components/SearchForm.astro';
+import StreetMap from '../../components/StreetMap.astro';
+import { textIn } from '../../i18n';
+import { LANGUAGES, languageAt } from '../../i18n/languages';
+import Layout from '../../layouts/Layout.astro';
+
+export function getStaticPaths() {
+  return LANGUAGES.map(({ path }) => ({ params: { lang: path || undefined } }));
+}
+
+const { layout, map } = textIn(languageAt(Astro.params.lang));
+---
+
+<Layout title={layout.map} description={map.description} isWide>
+  <h1 class="visually-hidden">{map.title}</h1>
+  <SearchForm />
+  <div class="map"><StreetMap /></div>
+  <Outcome />
+  <p class="legend quiet">{map.legend}</p>
+  <PlaceList />
+</Layout>
+
+<script>
+  import { pageText } from '../../i18n/page-text';
+  import { LazyMap } from '../../scripts/lazy-map';
+  import { showPlaces } from '../../scripts/place-list';
+  import { startSearch } from '../../scripts/search-form';
+
+  const text = pageText();
+  const map = new LazyMap(text);
+
+  startSearch(text, (outcome, filters) => {
+    showPlaces(outcome, filters, text);
+    map.show(outcome);
+  });
+</script>
+
+<style>
+  /* Leaves a strip of the page below the map, so that people see the list and can scroll past the map. */
+  .map {
+    height: calc(100dvh - 14.5rem);
+    min-height: 20rem;
+  }
+
+  .legend {
+    margin-bottom: 0.875rem;
+    font-size: 0.875rem;
+  }
+</style>

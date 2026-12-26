@@ -1,0 +1,205 @@
+---
+import { render } from 'astro:content';
+import DishList from '../components/DishList.astro';
+import Plate from '../components/Plate.astro';
+import { textIn } from '../i18n';
+import { languageAt } from '../i18n/languages';
+import { formatDate } from '../lib/format';
+import { summarizeMains } from '../lib/friendly';
+import { describePlace, toPlaceRecord, type Place } from '../lib/menus';
+import { pagePath } from '../lib/paths';
+import { explainPrice } from '../lib/price';
+import Layout from './Layout.astro';
+
+interface Props {
+  place: Place;
+}
+
+const { place } = Astro.props;
+const { data, writeUp } = place;
+const language = languageAt(Astro.params.lang);
+const text = textIn(language);
+const { plate, verdict } = toPlaceRecord(place);
+const { Content } = await render(place.original);
+---
+
+<Layout title={data.name} description={data.intro}>
+  <article>
+    {data.draft && <p class="draft quiet">{text.layout.draft}</p>}
+
+    <header>
+      <div class="title">
+        <Plate id={plate} />
+        <div>
+          <h1>{data.name}</h1>
+          <p class="quiet">{describePlace(data, text)}</p>
+          {data.price && <p class="quiet">{explainPrice(data.price, text)}</p>}
+        </div>
+      </div>
+      <p class={`label label--${verdict}`}>{summarizeMains(data, text)}</p>
+      <p class="intro">{data.intro}</p>
+    </header>
+
+    <aside>
+      <section aria-label={text.place.location}>
+        <slot name="address" />
+        <div class="buttons"><slot name="buttons" /></div>
+      </section>
+      {
+        data.watchOutFor.length > 0 && (
+          <section class="watch-out">
+            <h2>{text.place.watchOutFor}</h2>
+            <ul>
+              {data.watchOutFor.map((warning) => (
+                <li>{warning}</li>
+              ))}
+            </ul>
+          </section>
+        )
+      }
+    </aside>
+
+    <div class="menu">
+      <DishList dishes={data.dishes} note={data.noAlliums ? text.dishes.noAlliums : text.dishes.note} />
+      <slot name="photos" />
+
+      <section class="write-up">
+        <h2>{text.place.goodToKnow}</h2>
+        {writeUp ? writeUp.map((paragraph) => <p>{paragraph}</p>) : <Content />}
+      </section>
+
+      {
+        data.sources.length > 0 && (
+          <section>
+            <h2>{text.place.sources}</h2>
+            <ul class="sources">
+              {data.sources.map(({ title, url }) => (
+                <li>
+                  <a href={url}>{title}</a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )
+      }
+
+      <p class="quiet">{text.place.lastChecked(formatDate(data.lastChecked, text.locale))}</p>
+      <p><a class="pill" href={pagePath(language)}>{text.place.allPlaces}</a></p>
+    </div>
+  </article>
+</Layout>
+
+<style>
+  article {
+    display: grid;
+    gap: 1rem 3rem;
+    padding-top: 0.5rem;
+  }
+
+  .draft {
+    grid-column: 1 / -1;
+    font-size: 0.875rem;
+  }
+
+  header {
+    display: grid;
+    gap: 0.75rem;
+    justify-items: start;
+  }
+
+  .title {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+  }
+
+  .label {
+    border-radius: 0.875rem;
+    padding: 0.25rem 0.75rem;
+    font-size: 0.875rem;
+  }
+
+  aside,
+  .menu {
+    display: grid;
+    gap: 1rem;
+    align-content: start;
+  }
+
+  .buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+  }
+
+  .buttons :global(.pill) {
+    padding-inline: 0.75rem;
+    font-size: 0.875rem;
+  }
+
+  .watch-out {
+    padding: 0.75rem 1rem;
+    border-radius: 1rem;
+    background: var(--soft-yellow);
+    font-size: 0.9375rem;
+  }
+
+  .watch-out h2 {
+    font-size: 1rem;
+  }
+
+  .watch-out ul,
+  .sources {
+    padding-left: 1.125rem;
+  }
+
+  .menu {
+    gap: 1.75rem;
+  }
+
+  .write-up :global(p + p),
+  .write-up :global(h2 + p) {
+    margin-top: 0.625rem;
+  }
+
+  .sources {
+    margin-top: 0.375rem;
+  }
+
+  .sources a {
+    display: inline-block;
+    padding-block: 0.25rem;
+  }
+
+  @media (min-width: 52rem) {
+    article {
+      grid-template-columns: minmax(0, 1fr) 19rem;
+      grid-template-rows: auto auto 1fr;
+      padding-top: 1.25rem;
+    }
+
+    .title {
+      --plate-size: 6rem;
+    }
+
+    header,
+    .menu {
+      grid-column: 1;
+    }
+
+    aside {
+      grid-area: 2 / 2 / span 2;
+    }
+
+    header {
+      grid-row: 2;
+    }
+
+    aside > section:first-child {
+      padding: 1rem;
+      border: 1px solid var(--line);
+      border-radius: 1rem;
+    }
+  }
+</style>

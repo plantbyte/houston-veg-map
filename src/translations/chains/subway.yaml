@@ -1,0 +1,90 @@
+texts:
+  - en: Easy to check, because Subway publishes every ingredient. Some shops also have a vegan patty.
+    zh-TW: 很容易查，因為 Subway 公布所有成分。有些店還有純素肉排。
+    zh-CN: 很容易查，因为 Subway 公布所有配料。有些店还有纯素饼。
+    es: Fácil de revisar, porque Subway publica todos los ingredientes. Algunas tiendas también tienen una torta vegana.
+    vi: Dễ kiểm tra, vì Subway công bố mọi thành phần. Một số quán còn có miếng nhân thuần chay.
+
+  - en: Enchilada sauce, which contains chicken stock and chicken fat
+    zh-TW: 安吉拉捲醬（enchilada sauce），含雞高湯和雞油
+    zh-CN: 安吉拉卷酱（enchilada sauce），含鸡高汤和鸡油
+    es: La salsa para enchiladas, que lleva caldo y grasa de pollo
+    vi: Sốt enchilada, có nước dùng gà và mỡ gà
+
+  - en: Loaded baked potato soup, which contains bacon and chicken stock
+    zh-TW: 烤馬鈴薯濃湯，含培根和雞高湯
+    zh-CN: 烤土豆浓汤，含培根和鸡高汤
+    es: La sopa de papa al horno, que lleva tocino y caldo de pollo
+    vi: Súp khoai tây nướng, có thịt xông khói và nước dùng gà
+
+  - en: Cheese, if you avoid animal rennet. Subway only says "enzymes"
+    zh-TW: 起司，如果你不吃動物凝乳酶。Subway 只寫「酵素」
+    zh-CN: 奶酪，如果你不吃动物凝乳酶。Subway 只写“酶”
+    es: El queso, si evita el cuajo animal. Subway solo dice "enzimas"
+    vi: Phô mai, nếu bạn tránh men dịch vị động vật. Subway chỉ ghi là "enzyme"
+
+  - en: "For vegans: the creamy sauces have egg or milk. Mustard, teriyaki, and oil and vinegar don't"
+    zh-TW: 純素者：濃稠的白醬類含蛋或奶。芥末醬、照燒醬、油和醋則沒有
+    zh-CN: 纯素者：浓稠的白酱类含蛋或奶。芥末酱、照烧酱、油和醋则没有
+    es: "Para veganos: las salsas cremosas llevan huevo o leche. La mostaza, la teriyaki y el aceite con vinagre no"
+    vi: "Với người ăn thuần chay: các loại sốt kem có trứng hoặc sữa. Mù tạt, sốt teriyaki, dầu và giấm thì không"
+
+  - en: Veggie Delite sub or salad
+    zh-TW: 蔬菜潛艇堡或沙拉
+    zh-CN: 蔬菜潜艇堡或沙拉
+    es: Sub o ensalada Veggie Delite
+    vi: Bánh mì dài hoặc salad rau Veggie Delite
+
+  - en: If you are vegan, no cheese, on Italian or multigrain bread
+    zh-TW: 如果你吃純素，不要起司，選義式或雜糧麵包
+    zh-CN: 如果你吃纯素，不要奶酪，选意式或杂粮面包
+    es: Si es vegano, sin queso, en pan italiano o multigrano
+    vi: Nếu ăn thuần chay, không phô mai, chọn bánh mì Ý hoặc bánh mì ngũ cốc
+
+  - en: Veggie Patty sub
+    zh-TW: 素肉排潛艇堡
+    zh-CN: 素饼潜艇堡
+    es: Sub con torta de verduras
+    vi: Bánh mì dài kẹp nhân rau củ
+
+  - en: Do you have the patty? If you are vegan, no cheese, on Italian or multigrain bread
+    zh-TW: 有素肉排嗎？如果你吃純素，不要起司，選義式或雜糧麵包
+    zh-CN: 有素饼吗？如果你吃纯素，不要奶酪，选意式或杂粮面包
+    es: ¿Tienen la torta de verduras? Si es vegano, sin queso, en pan italiano o multigrano
+    vi: Có miếng nhân rau củ không? Nếu ăn thuần chay, không phô mai, chọn bánh mì Ý hoặc bánh mì ngũ cốc
+
+  - en: Broccoli Cheddar Soup
+    zh-TW: 青花菜切達起司湯
+    zh-CN: 西兰花切达奶酪汤
+    es: Sopa de brócoli y queso cheddar
+    vi: Súp bông cải xanh phô mai cheddar
+
+  - en: Do you have soup today?
+    zh-TW: 今天有湯嗎？
+    zh-CN: 今天有汤吗？
+    es: ¿Tienen sopa hoy?
+    vi: Hôm nay có súp không?
+
+  - en: Hash browns
+    zh-TW: 薯餅
+    zh-CN: 薯饼
+    es: Hash browns de papa
+    vi: Bánh khoai tây chiên
+
+  - en: Applesauce
+    zh-TW: 蘋果泥
+    zh-CN: 苹果泥
+    es: Puré de manzana
+    vi: Táo nghiền
+
+  - en: Cookies
+    zh-TW: 餅乾
+    zh-CN: 曲奇饼干
+    es: Galletas
+    vi: Bánh quy
+
+  - en: The Veggie Patty is made from vegetables, oat bran, and soy, without egg or milk. Subway lists it as a local option, so not every shop has it.
+    zh-TW: 素肉排是用蔬菜、燕麥麩和大豆做的，不含蛋和奶。Subway 把它列為各店自選的品項，所以不是每家店都有。
+    zh-CN: 素饼是用蔬菜、燕麦麸和大豆做的，不含蛋和奶。Subway 把它列为各店自选的品项，所以不是每家店都有。
+    es: La torta de verduras está hecha de verduras, salvado de avena y soya, sin huevo ni leche. Subway la incluye como opción local, así que no todas las tiendas la tienen.
+    vi: Miếng nhân rau củ làm từ rau, cám yến mạch và đậu nành, không có trứng hay sữa. Subway ghi đây là món tùy từng quán, nên không phải quán nào cũng có.

@@ -1,0 +1,94 @@
+---
+import { textIn } from '../i18n';
+import { languageAt } from '../i18n/languages';
+import { joinWithOr } from '../lib/format';
+import { nameDish, type Dish } from '../lib/friendly';
+import DietMark from './DietMark.astro';
+
+interface Props {
+  dishes: Dish[];
+  /** What vegetarian means here. Empty in languages where everyone knows. */
+  note: string;
+}
+
+const COURSES = ['main', 'starter', 'side', 'dessert', 'drink'] as const;
+
+const { dishes, note } = Astro.props;
+const { dishes: text, locale } = textIn(languageAt(Astro.params.lang));
+const sections = COURSES.map((course) => ({
+  heading: text.courses[course],
+  dishes: dishes.filter((dish) => dish.course === course),
+})).filter(({ dishes }) => dishes.length > 0);
+---
+
+{note && <p class="note quiet">{note}</p>}
+{
+  sections.map(({ heading, dishes }) => (
+    <section>
+      <h2>{heading}</h2>
+      <ul role="list">
+        {dishes.map((dish) => (
+          <li>
+            <DietMark diet={dish.diet} confirmed={dish.confirmed} />
+            <div>
+              <h3>{nameDish(dish)}</h3>
+              {dish.translatedName && <p lang="en">{dish.name}</p>}
+              <p class="quiet">
+                {text[dish.diet]}
+                {dish.recommended && <strong>{text.myPick}</strong>}
+              </p>
+              {dish.choices.length > 0 && (
+                <p>
+                  <b>{text.choose}</b> {joinWithOr(dish.choices, locale)}
+                </p>
+              )}
+              {dish.ask && (
+                <p class="ask">
+                  <b>{text.ask}</b> <span lang="en">{dish.ask}</span>
+                  {dish.translatedAsk && <span class="quiet translation">{dish.translatedAsk}</span>}
+                </p>
+              )}
+              {!dish.confirmed && <p class="quiet">{text.notConfirmed}</p>}
+            </div>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))
+}
+
+<style>
+  .note {
+    font-size: 0.875rem;
+  }
+
+  li {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 0.75rem;
+    max-width: none;
+    padding-block: 0.6875rem;
+    border-bottom: 1px solid var(--line);
+    font-size: 0.875rem;
+    line-height: 1.45;
+  }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+
+  strong {
+    margin-left: 0.5rem;
+    color: var(--text-green);
+  }
+
+  b {
+    font-weight: 600;
+  }
+
+  .translation {
+    display: block;
+  }
+</style>

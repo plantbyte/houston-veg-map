@@ -1,0 +1,48 @@
+---
+import AssistantPlace from '../../components/AssistantPlace.astro';
+import zipCenters from '../../data/houston-zips.json';
+import { en } from '../../i18n/en';
+import { ENGLISH } from '../../i18n/languages';
+import AssistantPage from '../../layouts/AssistantPage.astro';
+import { shortenResults } from '../../lib/assistants';
+import { getAllPlaces, toPlaceRecord } from '../../lib/menus';
+import { pagePath } from '../../lib/paths';
+import { createSearch, describeDistance } from '../../lib/search';
+
+export function getStaticPaths() {
+  return Object.keys(zipCenters).map((zip) => ({ params: { zip } }));
+}
+
+const { zip } = Astro.params;
+const places = await getAllPlaces(ENGLISH);
+const placesByUrl = new Map(places.map((place) => [place.url, place]));
+const search = createSearch(places.map(toPlaceRecord), zipCenters, en);
+const { places: nearby, farther, title } = search(new URLSearchParams({ zip }));
+const results = [...nearby, ...farther];
+const nearest = shortenResults(results);
+const hasRestaurants = nearest.some(({ address }) => address !== undefined);
+---
+
+<AssistantPage {title} description={`What a vegetarian can order near ${zip}, for AI assistants.`}>
+  <p>
+    {nearest.length} of {results.length} places in the guide, in the order the site recommends them. All of them, and
+    the rules for answering, are on the{' '}
+    <a href={pagePath(ENGLISH, 'assistants/')}>main page for AI assistants</a>.
+  </p>
+  <p>
+    Only call a dish vegetarian when it is under "Confirmed dishes". Always pass on the "Ask" text of a dish, because
+    some are only vegetarian or vegan with that change. {en.layout.confirmWithStaff}
+  </p>
+  {
+    hasRestaurants ? (
+      <p>Distances are straight lines from the middle of the zip code.</p>
+    ) : (
+      <p>The guide has no local restaurants yet, so these are chains.</p>
+    )
+  }
+  {
+    nearest.map((result) => (
+      <AssistantPlace place={placesByUrl.get(result.url)!} distance={describeDistance(result, en)} />
+    ))
+  }
+</AssistantPage>

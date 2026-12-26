@@ -1,0 +1,199 @@
+---
+import { textIn } from '../i18n';
+import { languageAt } from '../i18n/languages';
+import type { PlaceRecord } from '../lib/filter';
+import { MIN_OPTIONS } from '../lib/friendly';
+import { explainPrice } from '../lib/price';
+import { NEARBY_MILES } from '../lib/search';
+
+interface Props {
+  guide: PlaceRecord[];
+}
+
+const text = textIn(languageAt(Astro.params.lang));
+const { search } = text;
+const { guide } = Astro.props;
+
+const cuisines = unique(guide.flatMap((place) => place.cuisines))
+  .map((cuisine) => ({ value: cuisine, name: text.cuisines[cuisine] ?? cuisine }))
+  .sort((left, right) => left.name.localeCompare(right.name, text.locale));
+const cities = unique(guide.flatMap(({ address }) => address?.city ?? [])).sort(
+  (left, right) => left.localeCompare(right),
+);
+
+function unique(names: string[]): string[] {
+  return [...new Set(names)];
+}
+---
+
+{/* It is part of the search form, so its fields are read like the others. */}
+<dialog id="filters" aria-labelledby="filters-heading">
+  <header>
+    <h2 id="filters-heading">{search.filters}</h2>
+    <button id="close-filters" class="pill" type="button" aria-label={search.close}>×</button>
+  </header>
+  <label class="choice">
+    {search.cuisine}
+    <select name="cuisine">
+      <option value="">{search.allCuisines}</option>
+      {cuisines.map(({ value, name }) => <option {value}>{name}</option>)}
+    </select>
+  </label>
+  <label class="choice">
+    {search.city}
+    <select name="city">
+      <option value="">{search.allCities}</option>
+      {cities.map((city) => <option>{city}</option>)}
+    </select>
+  </label>
+  <label class="choice">
+    {search.price}
+    <select name="price" aria-describedby="price-hint">
+      <option value="">{search.allPrices}</option>
+      <option value="$">{explainPrice('$', text)}</option>
+      <option value="$$">{search.upToMiddlePrice}</option>
+    </select>
+  </label>
+  <p id="price-hint" class="quiet">{search.priceHint}</p>
+  <label class="switch">
+    {search.friendlyOnly(MIN_OPTIONS)}
+    <input name="friendly" type="checkbox" role="switch" />
+  </label>
+  <label class="switch">
+    {search.hasVegan}
+    <input name="vegan" type="checkbox" role="switch" />
+  </label>
+  <label class="switch">
+    {search.includeFarther(NEARBY_MILES)}
+    <input name="farther" type="checkbox" role="switch" />
+  </label>
+  <footer>
+    <button class="pill" type="button" data-clear-filters>{search.clear}</button>
+    <button id="show-results" class="pill pill--main">{search.show(guide.length)}</button>
+  </footer>
+</dialog>
+
+<style>
+  dialog {
+    width: min(100%, 28rem);
+    max-width: none;
+    padding: 1rem 1.25rem 1.25rem;
+    border: 0;
+    border-radius: 1.5rem;
+    background: var(--page);
+    color: var(--text);
+  }
+
+  dialog::backdrop {
+    background: rgb(15 22 18 / 55%);
+  }
+
+  /* On a phone the panel sits at the bottom, close to the thumb. */
+  @media (max-width: 40rem) {
+    dialog {
+      width: 100%;
+      margin-block: auto 0;
+      border-radius: 1.5rem 1.5rem 0 0;
+    }
+
+    dialog[open] {
+      animation: slide-up 180ms ease-out;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    dialog[open] {
+      animation: none;
+    }
+  }
+
+  @keyframes slide-up {
+    from {
+      transform: translateY(30%);
+    }
+  }
+
+  header,
+  footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+
+  #close-filters {
+    width: var(--touch-target);
+    padding: 0;
+    font-size: 1.375rem;
+  }
+
+  .choice {
+    display: grid;
+    gap: 0.25rem;
+    margin-top: 0.875rem;
+    font-weight: 600;
+  }
+
+  select {
+    width: 100%;
+    min-height: 3rem;
+    padding-inline: 0.75rem;
+    border: 1px solid var(--field-line);
+    border-radius: 0.75rem;
+    background: var(--page);
+    color: var(--text);
+    font: 400 1rem var(--fonts);
+  }
+
+  .switch {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: 3.25rem;
+    border-bottom: 1px solid var(--line);
+  }
+
+  #price-hint {
+    margin-top: 0.25rem;
+    font-size: 0.8125rem;
+  }
+
+  #price-hint + .switch {
+    margin-top: 0.75rem;
+  }
+
+  [role='switch'] {
+    flex: none;
+    width: 2.75rem;
+    height: 1.625rem;
+    margin: 0;
+    padding: 0.1875rem;
+    border-radius: 99rem;
+    background: var(--field-line);
+    appearance: none;
+    cursor: pointer;
+  }
+
+  [role='switch']::before {
+    display: block;
+    height: 100%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: #ffffff;
+    content: '';
+    transition: translate 120ms;
+  }
+
+  [role='switch']:checked {
+    background: var(--green);
+  }
+
+  [role='switch']:checked::before {
+    translate: 1.125rem;
+  }
+
+  footer {
+    margin-top: 1rem;
+  }
+</style>

@@ -1,0 +1,132 @@
+texts:
+  - en: A fully vegetarian Indian restaurant with thalis, dosas, and Mumbai street food, near Willowbrook.
+    zh-TW: 全素食的印度餐廳，在 Willowbrook 附近，有印度定食拼盤、多薩餅和孟買街頭小吃。
+    zh-CN: 全素食的印度餐厅，在 Willowbrook 附近，有印度定食拼盘、多萨饼和孟买街头小吃。
+    es: Un restaurante indio totalmente vegetariano con thalis, dosas y comida callejera de Mumbai, cerca de Willowbrook.
+    vi: Nhà hàng Ấn Độ hoàn toàn chay có thali, dosa và món ăn đường phố Mumbai, gần Willowbrook.
+
+  - en: "For vegans: butter, ghee, and paneer. Only the thali and the pav bhaji are marked vegan"
+    zh-TW: 純素者：奶油、印度酥油（ghee）和印度起司（paneer）。只有定食拼盤和 pav bhaji 有標示純素的
+    zh-CN: 纯素者：黄油、印度酥油（ghee）和印度奶酪（paneer）。只有定食拼盘和 pav bhaji 有标示纯素的
+    es: "Para veganos: la mantequilla, el ghee y el paneer. Solo el thali y el pav bhaji están marcados como veganos"
+    vi: "Với người ăn thuần chay: bơ sữa, bơ ghee và phô mai paneer. Chỉ có thali và pav bhaji được ghi là thuần chay"
+
+  - en: Standard thali with 3 curries
+    zh-TW: 標準定食拼盤，附 3 種咖哩（Thali）
+    zh-CN: 标准定食拼盘，附 3 种咖喱（Thali）
+    es: Thali estándar con 3 currys
+    vi: Thali thường với 3 món cà ri
+
+  - en: Special thali with 5 curries
+    zh-TW: 特級定食拼盤，附 5 種咖哩（Thali）
+    zh-CN: 特级定食拼盘，附 5 种咖喱（Thali）
+    es: Thali especial con 5 currys
+    vi: Thali đặc biệt với 5 món cà ri
+
+  - en: Vegan thali
+    zh-TW: 純素定食拼盤（Thali）
+    zh-CN: 纯素定食拼盘（Thali）
+    es: Thali vegano
+    vi: Thali thuần chay
+
+  - en: Vegan pav bhaji
+    zh-TW: 純素蔬菜泥咖哩配餐包（Pav bhaji）
+    zh-CN: 纯素蔬菜泥咖喱配餐包（Pav bhaji）
+    es: Pav bhaji vegano (puré de verduras con pan)
+    vi: Pav bhaji thuần chay (rau củ nghiền với bánh mì)
+
+  - en: Chana masala
+    zh-TW: 香料鷹嘴豆咖哩
+    zh-CN: 香料鹰嘴豆咖喱
+    es: Chana masala (curry de garbanzos)
+    vi: Cà ri đậu gà chana masala
+
+  - en: Bhindi masala, with okra
+    zh-TW: 香料秋葵（Bhindi masala）
+    zh-CN: 香料秋葵（Bhindi masala）
+    es: Bhindi masala, con okra
+    vi: Đậu bắp xào gia vị bhindi masala
+
+  - en: Kala chana (black chickpeas)
+    zh-TW: 黑鷹嘴豆咖哩（Kala chana）
+    zh-CN: 黑鹰嘴豆咖喱（Kala chana）
+    es: Kala chana (garbanzos negros)
+    vi: Kala chana (đậu gà đen)
+
+  - en: Malai kofta
+    zh-TW: 奶油醬丸子咖哩（Malai kofta）
+    zh-CN: 奶油酱丸子咖喱（Malai kofta）
+    es: Malai kofta (albóndigas vegetarianas en salsa cremosa)
+    vi: Malai kofta (viên chay sốt kem)
+
+  - en: Palak paneer
+    zh-TW: 菠菜印度起司咖哩（Palak paneer）
+    zh-CN: 菠菜印度奶酪咖喱（Palak paneer）
+    es: Palak paneer (queso en salsa de espinaca)
+    vi: Phô mai paneer sốt rau bina (palak paneer)
+
+  - en: Masala dosa
+    zh-TW: 香料多薩餅（Masala dosa）
+    zh-CN: 香料多萨饼（Masala dosa）
+    es: Masala dosa
+    vi: Bánh dosa masala
+
+  - en: Paneer tikka masala dosa
+    zh-TW: 印度起司提卡瑪薩拉多薩餅
+    zh-CN: 印度奶酪提卡玛萨拉多萨饼
+    es: Dosa de paneer tikka masala
+    vi: Bánh dosa phô mai paneer tikka masala
+
+  - en: Chole bhature
+    zh-TW: 鷹嘴豆咖哩配炸餅（Chole bhature）
+    zh-CN: 鹰嘴豆咖喱配炸饼（Chole bhature）
+    es: Chole bhature (garbanzos con pan frito)
+    vi: Chole bhature (cà ri đậu gà với bánh chiên)
+
+  - en: Vegetable biryani
+    zh-TW: 蔬菜印度香飯
+    zh-CN: 蔬菜印度香饭
+    es: Biryani de verduras
+    vi: Cơm biryani rau củ
+
+  - en: Vegetable Hakka noodles
+    zh-TW: 印度中式蔬菜炒麵（Hakka noodles）
+    zh-CN: 印度中式蔬菜炒面（Hakka noodles）
+    es: Fideos hakka con verduras
+    vi: Mì xào Hakka rau củ kiểu Ấn
+
+  - en: Gobi Manchurian
+    zh-TW: 印度中式香辣花椰菜（Gobi Manchurian）
+    zh-CN: 印度中式香辣花椰菜（Gobi Manchurian）
+    es: Gobi manchurian (coliflor picante)
+    vi: Bông cải trắng sốt cay gobi Manchurian
+
+  - en: Vegetable samosas
+    zh-TW: 印度蔬菜咖哩餃
+    zh-CN: 印度蔬菜咖喱角
+    es: Samosas de verduras
+    vi: Bánh samosa rau củ
+
+  - en: Idli with sambar
+    zh-TW: 印度蒸米糕配扁豆蔬菜湯（Idli, sambar）
+    zh-CN: 印度蒸米糕配扁豆蔬菜汤（Idli, sambar）
+    es: Idli con sambar
+    vi: Bánh gạo hấp idli với sambar
+
+  - en: Paneer pakora
+    zh-TW: 印度炸起司（Paneer pakora）
+    zh-CN: 印度炸奶酪（Paneer pakora）
+    es: Pakora de paneer
+    vi: Phô mai paneer chiên bột pakora
+
+  - en: A thali is a platter with small servings of several dishes, and the curries in it change every day. Pav bhaji is mashed vegetables with soft rolls. There are about 20 curries and 10 dosas, more than the ones listed here.
+    zh-TW: Thali 是一盤有好幾樣小份菜的拼盤，裡面的咖哩每天不同。Pav bhaji 是蔬菜泥配軟餐包。咖哩大約有 20 種，多薩餅有 10 種，比這裡列的多。
+    zh-CN: Thali 是一盘有好几样小份菜的拼盘，里面的咖喱每天不同。Pav bhaji 是蔬菜泥配软餐包。咖喱大约有 20 种，多萨饼有 10 种，比这里列的多。
+    es: Un thali es un plato con porciones pequeñas de varias cosas, y sus currys cambian cada día. El pav bhaji es puré de verduras con panecillos suaves. Hay unos 20 currys y 10 dosas, más que los de esta lista.
+    vi: Thali là một mâm gồm vài món, mỗi món một ít, và các món cà ri trong đó thay đổi mỗi ngày. Pav bhaji là rau củ nghiền ăn với bánh mì mềm. Quán có khoảng 20 món cà ri và 10 loại dosa, nhiều hơn danh sách ở đây.
+
+  - en: It is open from noon to 8:45 PM and closed on Mondays.
+    zh-TW: 中午 12:00 到晚上 8:45 營業，星期一休息。
+    zh-CN: 中午 12:00 到晚上 8:45 营业，星期一休息。
+    es: Abre del mediodía a las 8:45 p. m. y cierra los lunes.
+    vi: Quán mở cửa từ 12 giờ trưa đến 8:45 tối, nghỉ thứ Hai.

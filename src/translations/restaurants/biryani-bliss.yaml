@@ -1,0 +1,114 @@
+texts:
+  - en: Call first, because it may be closed for a while. An Indian restaurant with a dozen vegetarian curries in a section of their own.
+    zh-TW: 請先打電話，因為這家店可能會暫停營業一陣子。印度餐廳，有十幾道素食咖哩自成一區。
+    zh-CN: 请先打电话，因为这家店可能会暂停营业一阵子。印度餐厅，有十几道素食咖喱自成一区。
+    es: Llame primero, porque puede estar cerrado por un tiempo. Un restaurante indio con una docena de currys vegetarianos en su propia sección.
+    vi: Hãy gọi trước, vì quán có thể đang tạm đóng cửa một thời gian. Nhà hàng Ấn Độ có khoảng chục món cà ri chay ở một mục riêng.
+
+  - en: "For vegans: ghee, butter, cream, and paneer. The menu doesn't show which dishes are vegan"
+    zh-TW: 純素者：印度酥油（ghee）、奶油、鮮奶油和印度起司（paneer）。菜單沒有標出哪些菜是純素
+    zh-CN: 纯素者：印度酥油（ghee）、黄油、鲜奶油和印度奶酪（paneer）。菜单没有标出哪些菜是纯素
+    es: "Para veganos: el ghee, la mantequilla, la crema y el paneer. El menú no indica qué platos son veganos"
+    vi: "Với người ăn thuần chay: bơ ghee, bơ sữa, kem và phô mai paneer. Thực đơn không ghi món nào là thuần chay"
+
+  - en: Eggplant in tamarind and peanut sauce (Ennai Kathirikai Kuzhambu)
+    zh-TW: 羅望子花生醬茄子（Ennai Kathirikai Kuzhambu）
+    zh-CN: 罗望子花生酱茄子（Ennai Kathirikai Kuzhambu）
+    es: Berenjena en salsa de tamarindo y cacahuate (Ennai Kathirikai Kuzhambu)
+    vi: Cà tím sốt me và đậu phộng (Ennai Kathirikai Kuzhambu)
+
+  - en: Chana masala
+    zh-TW: 香料鷹嘴豆咖哩
+    zh-CN: 香料鹰嘴豆咖喱
+    es: Chana masala (curry de garbanzos)
+    vi: Cà ri đậu gà chana masala
+
+  - en: Aloo gobi
+    zh-TW: 馬鈴薯花椰菜咖哩
+    zh-CN: 土豆花椰菜咖喱
+    es: Aloo gobi (papa y coliflor)
+    vi: Cà ri khoai tây bông cải trắng aloo gobi
+
+  - en: Bhindi masala, with okra
+    zh-TW: 香料秋葵（Bhindi masala）
+    zh-CN: 香料秋葵（Bhindi masala）
+    es: Bhindi masala, con okra
+    vi: Đậu bắp xào gia vị bhindi masala
+
+  - en: Dal tadka
+    zh-TW: 爆香扁豆咖哩（Dal tadka）
+    zh-CN: 爆香扁豆咖喱（Dal tadka）
+    es: Dal tadka (lentejas con especias)
+    vi: Đậu lăng dal tadka
+
+  - en: Saag paneer
+    zh-TW: 菠菜印度起司咖哩（Saag paneer）
+    zh-CN: 菠菜印度奶酪咖喱（Saag paneer）
+    es: Saag paneer (queso en salsa de espinaca)
+    vi: Phô mai paneer sốt rau bina (saag paneer)
+
+  - en: Paneer tikka masala
+    zh-TW: 印度起司提卡瑪薩拉咖哩
+    zh-CN: 印度奶酪提卡玛萨拉咖喱
+    es: Paneer tikka masala
+    vi: Phô mai paneer tikka masala
+
+  - en: Hakka noodles
+    zh-TW: 印度中式炒麵（Hakka noodles）
+    zh-CN: 印度中式炒面（Hakka noodles）
+    es: Fideos hakka
+    vi: Mì xào Hakka kiểu Ấn
+
+  - en: The veg version, please
+    zh-TW: 請給我素食（veg）的
+    zh-CN: 请给我素食（veg）的
+    es: La versión vegetariana ("veg"), por favor
+    vi: Cho tôi loại chay (veg)
+
+  - en: Kothu parotta
+    zh-TW: 炒碎烙餅（Kothu parotta）
+    zh-CN: 炒碎烙饼（Kothu parotta）
+    es: Kothu parotta (pan plano picado)
+    vi: Kothu parotta (bánh dẹt cắt nhỏ xào)
+
+  - en: Samosa chaat
+    zh-TW: 印度咖哩餃香料小吃（Samosa chaat）
+    zh-CN: 印度咖喱角香料小吃（Samosa chaat）
+    es: Samosa chaat
+    vi: Samosa chaat (bánh samosa với sốt)
+
+  - en: Gobi Manchurian
+    zh-TW: 印度中式香辣花椰菜（Gobi Manchurian）
+    zh-CN: 印度中式香辣花椰菜（Gobi Manchurian）
+    es: Gobi manchurian (coliflor picante)
+    vi: Bông cải trắng sốt cay gobi Manchurian
+
+  - en: Idli
+    zh-TW: 印度蒸米糕（Idli）
+    zh-CN: 印度蒸米糕（Idli）
+    es: Idli
+    vi: Bánh gạo hấp idli
+
+  - en: Hot and sour soup
+    zh-TW: 酸辣湯
+    zh-CN: 酸辣汤
+    es: Sopa agripicante
+    vi: Súp chua cay
+
+  - en: Everything under "Appetizers Veg", "Tandoori Veg", and "Veg Entrees" is vegetarian. Soups, noodles, fried rice, and kothu parotta, which is chopped flatbread, come in a veg version and in others with egg or chicken.
+    zh-TW: 「Appetizers Veg」、「Tandoori Veg」和「Veg Entrees」底下的都是素食。湯、麵、炒飯和 kothu parotta（切碎的烙餅）有素食的，也有加蛋或雞肉的。
+    zh-CN: “Appetizers Veg”、“Tandoori Veg”和“Veg Entrees”底下的都是素食。汤、面、炒饭和 kothu parotta（切碎的烙饼）有素食的，也有加蛋或鸡肉的。
+    es: Todo lo que está en "Appetizers Veg", "Tandoori Veg" y "Veg Entrees" es vegetariano. Las sopas, los fideos, el arroz frito y el kothu parotta, que es pan plano picado, vienen en una versión vegetariana y en otras con huevo o pollo.
+    vi: Mọi món trong mục "Appetizers Veg", "Tandoori Veg" và "Veg Entrees" đều là món chay. Súp, mì, cơm chiên và kothu parotta, tức bánh dẹt cắt nhỏ, có loại chay và loại khác có trứng hoặc gà.
+
+  - en: If you are vegan, ask which curries are made without ghee. The restaurant's website suggests the eggplant curry and the dal tadka.
+    zh-TW: 如果你吃純素，請問哪些咖哩不加印度酥油（ghee）。餐廳網站推薦茄子咖哩和 dal tadka。
+    zh-CN: 如果你吃纯素，请问哪些咖喱不加印度酥油（ghee）。餐厅网站推荐茄子咖喱和 dal tadka。
+    es: Si es vegano, pregunte qué currys se hacen sin ghee. El sitio web del restaurante sugiere el curry de berenjena y el dal tadka.
+    vi: Nếu ăn thuần chay, hãy hỏi món cà ri nào không dùng bơ ghee. Trang web của nhà hàng gợi ý cà ri cà tím và dal tadka.
+
+  - en: Call 832-653-3236 before you go. It is closed on Mondays, and from Tuesday to Thursday also between lunch and dinner, from 2:30 to 5 PM. Its website gives two different answers about the other days.
+    zh-TW: 去之前請先打 832-653-3236。星期一休息，星期二到星期四的午餐和晚餐之間，下午 2:30 到 5:00 也休息。其他日子的時間，網站上有兩種說法。
+    zh-CN: 去之前请先打 832-653-3236。星期一休息，星期二到星期四的午餐和晚餐之间，下午 2:30 到 5:00 也休息。其他日子的时间，网站上有两种说法。
+    es: Llame al 832-653-3236 antes de ir. Cierra los lunes, y de martes a jueves también entre el almuerzo y la cena, de 2:30 a 5 p. m. Sobre los demás días, su sitio web da dos respuestas distintas.
+    vi: Hãy gọi 832-653-3236 trước khi đi. Quán nghỉ thứ Hai, và từ thứ Ba đến thứ Năm còn nghỉ giữa bữa trưa và bữa tối, từ 2:30 đến 5 giờ chiều. Về các ngày khác, trang web của quán ghi hai kiểu khác nhau.

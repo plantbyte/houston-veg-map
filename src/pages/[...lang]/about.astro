@@ -1,0 +1,100 @@
+---
+import { GOOGLE_MAPS_KEY } from '../../config';
+import { textIn } from '../../i18n';
+import { aboutTextIn } from '../../i18n/about';
+import { LANGUAGES, languageAt } from '../../i18n/languages';
+import Layout from '../../layouts/Layout.astro';
+import { MIN_OPTIONS } from '../../lib/friendly';
+
+export function getStaticPaths() {
+  return LANGUAGES.map(({ path }) => ({ params: { lang: path || undefined } }));
+}
+
+const language = languageAt(Astro.params.lang);
+const about = aboutTextIn(language);
+const { label, dishes } = textIn(language);
+const { labels } = about;
+
+const definitions = [
+  { term: dishes.vegetarian, meaning: labels.vegetarian },
+  { term: dishes.vegan, meaning: labels.vegan },
+  { term: label.friendly, meaning: labels.friendly(MIN_OPTIONS) },
+  { term: label.limited, meaning: labels.limited(MIN_OPTIONS) },
+  { term: label.none, meaning: labels.none },
+  { term: label.allVegetarian, meaning: labels.allVegetarian },
+];
+---
+
+<Layout title={about.title} description={about.description}>
+  <h1>{about.heading}</h1>
+  <p>{about.intro}</p>
+
+  <h2>{labels.heading}</h2>
+  <dl>
+    {
+      definitions.map(({ term, meaning }) => (
+        <>
+          <dt>{term}</dt>
+          <dd>{meaning}</dd>
+        </>
+      ))
+    }
+  </dl>
+
+  {
+    [about.counting, about.price, about.chains, about.ordering, about.translations, about.training].map(({ heading, paragraphs }) => (
+      <>
+        <h2>{heading}</h2>
+        {paragraphs.map((paragraph) => (
+          <p>{paragraph}</p>
+        ))}
+      </>
+    ))
+  }
+
+  {
+    GOOGLE_MAPS_KEY && (
+      <>
+        <h2>{about.google.heading}</h2>
+        {about.google.paragraphs.map((paragraph) => (
+          <p>{paragraph}</p>
+        ))}
+        <p>
+          <a href="https://maps.google.com/help/terms_maps/">{about.google.terms}</a>
+        </p>
+        <p>
+          <a href="https://policies.google.com/privacy">{about.google.privacy}</a>
+        </p>
+      </>
+    )
+  }
+</Layout>
+
+<style>
+  h1 {
+    margin-block: 1.25rem 0.75rem;
+  }
+
+  h2 {
+    margin-block: 2rem 0.625rem;
+  }
+
+  p + p {
+    margin-top: 0.75rem;
+  }
+
+  dl {
+    display: grid;
+    gap: 0.125rem;
+    margin: 0;
+  }
+
+  dt {
+    font-weight: 600;
+  }
+
+  dd {
+    max-width: 65ch;
+    margin: 0 0 0.75rem;
+  }
+</style>

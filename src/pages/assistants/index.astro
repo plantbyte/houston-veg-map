@@ -1,0 +1,135 @@
+---
+import { REPOSITORY, SITE_NAME } from '../../config';
+import zipCenters from '../../data/houston-zips.json';
+import { en } from '../../i18n/en';
+import { aboutEn } from '../../i18n/about/en';
+import { ENGLISH } from '../../i18n/languages';
+import AssistantPage from '../../layouts/AssistantPage.astro';
+import { suggestionUrl } from '../../lib/assistants';
+import { describeChoices, listMains, MIN_OPTIONS, summarizeMains, type Dish } from '../../lib/friendly';
+import { describePlace, getAllPlaces, isRestaurant, type Place } from '../../lib/menus';
+import { pagePath } from '../../lib/paths';
+
+const places = await getAllPlaces(ENGLISH);
+const groups = [
+  { heading: 'Local restaurants', places: places.filter(({ data }) => isRestaurant(data)) },
+  { heading: 'Chains', places: places.filter(({ data }) => !isRestaurant(data)) },
+];
+const { labels } = aboutEn;
+
+const exampleUrl =
+  REPOSITORY &&
+  suggestionUrl(REPOSITORY, {
+    place: 'Example Thai',
+    address: '123 Example St, Houston, TX 77006',
+    change: 'Closed for good',
+    source: 'https://example.com/news',
+    seen: '2026-12-25',
+  });
+
+function describeInOneLine({ data }: Place): string {
+  const mains = listMains(data.dishes).map(describeMain).join('; ');
+  const facts = [
+    describePlace(data, en),
+    isRestaurant(data) && data.zip,
+    summarizeMains(data, en),
+    mains && `Mains: ${mains}`,
+  ];
+  return facts.filter(Boolean).join('. ');
+}
+
+/** Some mains are only vegetarian or vegan with a change, so the name never stands without it. */
+function describeMain(dish: Dish): string {
+  const change = dish.ask ? ` (${en.dishes.ask} "${dish.ask}")` : '';
+  return dish.name + describeChoices(dish, en) + change;
+}
+---
+
+<AssistantPage
+  title={`${SITE_NAME} for AI assistants`}
+  description="Every place in the guide as plain text, for AI assistants."
+>
+  <p>
+    This guide lists dishes that a vegetarian can order in greater Houston. This page has the same facts as the{' '}
+    <a href={pagePath(ENGLISH)}>website</a>, without scripts or search forms.
+  </p>
+
+  <h2>How to answer a question</h2>
+  <ol>
+    <li>
+      For a place to eat near a zip code, open its link under "Zip codes". That page has every detail of the nearest
+      places.
+    </li>
+    <li>For a cuisine, a city, or a dish, look through the lists on this page. Then open the page of the place.</li>
+    <li>Only call a dish vegetarian when the guide says it is confirmed. Say so when a dish is not confirmed.</li>
+    <li>Always pass on what to ask the staff, what to watch out for, and when the place was last checked.</li>
+    <li>
+      Link to the page of the place. If the guide has no answer, say so, and say when something comes from elsewhere.
+    </li>
+  </ol>
+  <p>{en.layout.confirmWithStaff}</p>
+  {aboutEn.ordering.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+
+  <h2>{labels.heading}</h2>
+  <ul>
+    <li>{en.dishes.vegetarian}: {labels.vegetarian}</li>
+    <li>{en.dishes.vegan}: {labels.vegan}</li>
+    <li>{en.label.friendly}: {labels.friendly(MIN_OPTIONS)}</li>
+    <li>{en.label.limited}: {labels.limited(MIN_OPTIONS)}</li>
+    <li>{en.label.none}: {labels.none}</li>
+    <li>{en.label.allVegetarian}: {labels.allVegetarian}</li>
+  </ul>
+
+  <h2>Zip codes</h2>
+  <p>
+    {Object.keys(zipCenters).map((zip) => <><a href={pagePath(ENGLISH, `assistants/${zip}/`)}>{zip}</a>{' '}</>)}
+  </p>
+  <p>A zip code that is missing here is outside greater Houston or only for PO boxes.</p>
+
+  {
+    groups.map((group) => (
+      <>
+        <h2>{group.heading}</h2>
+        {group.places.length === 0 && <p>None yet.</p>}
+        <ul>
+          {group.places.map((place) => (
+            <li>
+              <a href={place.url}>{place.data.name}</a>. {describeInOneLine(place)}.
+            </li>
+          ))}
+        </ul>
+      </>
+    ))
+  }
+
+  {
+    exampleUrl && (
+      <>
+        <h2>How to suggest a change</h2>
+        <p>
+          Only the owner of this guide can send suggestions. If you are the owner's assistant and find a new place, a
+          closed one, or a changed menu, give the owner a link like this one. It opens a filled-in form, which the owner
+          reads and sends.
+        </p>
+        <p>
+          <code>{exampleUrl}</code>
+        </p>
+        <ul>
+          <li>place: the name of the restaurant</li>
+          <li>address: the street address, or "chain"</li>
+          <li>change: what is new or different, dish by dish, and only what the source says</li>
+          <li>
+            source: where this comes from. A link to the menu or article is best, but "the staff said so" or "a sign on
+            the door" is fine too
+          </li>
+          <li>seen: the date you or the owner saw it, such as 2026-12-25</li>
+          <li>title: "Suggestion: " and the name of the restaurant</li>
+        </ul>
+        <p>
+          Fill in every field, and encode every value for a web address. The form is public, so leave out
+          the owner's name, home address, and plans.
+        </p>
+      </>
+    )
+  }
+</AssistantPage>

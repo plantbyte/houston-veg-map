@@ -1,0 +1,106 @@
+---
+import { render } from 'astro:content';
+import { en } from '../i18n/en';
+import { formatDate, joinWithOr } from '../lib/format';
+import { summarizeMains, type Dish } from '../lib/friendly';
+import { formatAddress, nearestBranchUrl } from '../lib/maps-link';
+import { describePlace, isRestaurant, type Place } from '../lib/menus';
+import { explainPrice } from '../lib/price';
+
+interface Props {
+  place: Place;
+  /** Such as "4.2 mi". A chain has none. */
+  distance: string;
+}
+
+const { place, distance } = Astro.props;
+const { data } = place;
+const { Content } = await render(place.original);
+const confirmed = data.dishes.filter((dish) => dish.confirmed);
+const unconfirmed = data.dishes.filter((dish) => !dish.confirmed);
+
+function describeDish({ name, course, diet, recommended, choices, ask }: Dish): string {
+  return [
+    `${name} (${course}, ${diet}${recommended ? ', recommended' : ''}).`,
+    choices.length > 0 && `${en.dishes.choose} ${joinWithOr(choices, en.locale)}.`,
+    ask && `${en.dishes.ask} "${ask}".`,
+  ]
+    .filter(Boolean)
+    .join(' ');
+}
+---
+
+<section>
+  <h2><a href={place.url}>{data.name}</a></h2>
+  {data.draft && <p>{en.layout.draft}</p>}
+  {
+    isRestaurant(data) ? (
+      <p>
+        {formatAddress(data)} ({distance})
+      </p>
+    ) : (
+      <p>
+        {en.place.chainNote}. <a href={nearestBranchUrl(data.name)}>{en.place.nearestBranch}</a>
+      </p>
+    )
+  }
+  <p>{describePlace(data, en)}. {summarizeMains(data, en)}. {data.intro}</p>
+  {data.noAlliums && <p>{en.dishes.noAlliums}</p>}
+  {data.price && <p>Price: {explainPrice(data.price, en)}</p>}
+  {
+    confirmed.length > 0 && (
+      <>
+        <h3>Confirmed dishes</h3>
+        <ul>
+          {confirmed.map((dish) => (
+            <li>{describeDish(dish)}</li>
+          ))}
+        </ul>
+      </>
+    )
+  }
+  {
+    unconfirmed.length > 0 && (
+      <>
+        <h3>Dishes that are not confirmed</h3>
+        <ul>
+          {unconfirmed.map((dish) => (
+            <li>
+              <strong>NOT CONFIRMED: ask the staff before you order.</strong> {describeDish(dish)}
+            </li>
+          ))}
+        </ul>
+      </>
+    )
+  }
+  {
+    data.watchOutFor.length > 0 && (
+      <>
+        <h3>{en.place.watchOutFor}</h3>
+        <ul>
+          {data.watchOutFor.map((warning) => (
+            <li>{warning}</li>
+          ))}
+        </ul>
+      </>
+    )
+  }
+  <h3>{en.place.goodToKnow}</h3>
+  <Content />
+  <p>
+    {en.place.lastChecked(formatDate(data.lastChecked, en.locale))}
+    {
+      data.sources.length > 0 && (
+        <>
+          {' '}Sources:{' '}
+          {data.sources.map(({ title, url }, index) => (
+            <>
+              {index > 0 && ', '}
+              <a href={url}>{title}</a>
+            </>
+          ))}
+        </>
+      )
+    }
+  </p>
+</section>

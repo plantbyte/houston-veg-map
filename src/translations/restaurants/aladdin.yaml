@@ -1,0 +1,198 @@
+texts:
+  - en: Fill a plate from 19 salads and vegetables without meat, or have the falafel with three of them.
+    zh-TW: 可以從 19 種無肉沙拉和蔬菜裡選，湊成一盤，或是點炸鷹嘴豆餅配其中三樣。
+    zh-CN: 可以从 19 种无肉沙拉和蔬菜里选，凑成一盘，或是点炸鹰嘴豆丸子配其中三样。
+    es: Llene un plato con 19 ensaladas y verduras sin carne para escoger, o pida el falafel con tres de ellas.
+    vi: Chọn đầy một đĩa từ 19 loại salad và rau không thịt, hoặc gọi falafel với ba loại trong số đó.
+
+  - en: Saffron rice. The menu doesn't say whether it is cooked in meat broth
+    zh-TW: 番紅花飯。菜單沒有說是不是用肉湯煮的
+    zh-CN: 藏红花饭。菜单没有说是不是用肉汤煮的
+    es: El arroz con azafrán. El menú no dice si se cocina en caldo de carne
+    vi: Cơm nghệ tây. Thực đơn không nói có nấu bằng nước dùng thịt hay không
+
+  - en: "For vegans: the garlic dip, which is made with dairy, and the sides with feta or other cheese"
+    zh-TW: 純素者：大蒜沾醬含奶，有些配菜含菲達起司或其他起司
+    zh-CN: 纯素者：大蒜蘸酱含奶，有些配菜含菲达奶酪或其他奶酪
+    es: "Para veganos: el dip de ajo, que se hace con lácteos, y los acompañamientos con queso feta u otro queso"
+    vi: "Với người ăn thuần chay: sốt chấm tỏi làm từ sữa, và các món ăn kèm có phô mai feta hoặc phô mai khác"
+
+  - en: Plate of 4 veggie sides
+    zh-TW: 4 樣蔬菜配菜拼盤
+    zh-CN: 4 样蔬菜配菜拼盘
+    es: Plato de 4 acompañamientos vegetarianos
+    vi: Đĩa 4 món rau ăn kèm
+
+  - en: chickpea salad
+    zh-TW: 鷹嘴豆沙拉
+    zh-CN: 鹰嘴豆沙拉
+    es: ensalada de garbanzos
+    vi: salad đậu gà
+
+  - en: lentil salad
+    zh-TW: 扁豆沙拉
+    zh-CN: 扁豆沙拉
+    es: ensalada de lentejas
+    vi: salad đậu lăng
+
+  - en: fried okra
+    zh-TW: 炸秋葵
+    zh-CN: 炸秋葵
+    es: okra frita
+    vi: đậu bắp chiên
+
+  - en: lemon cilantro potatoes
+    zh-TW: 檸檬香菜馬鈴薯
+    zh-CN: 柠檬香菜土豆
+    es: papas con limón y cilantro
+    vi: khoai tây chanh ngò rí
+
+  - en: tabbouleh
+    zh-TW: 荷蘭芹碎麥沙拉
+    zh-CN: 欧芹碎麦沙拉
+    es: tabulé
+    vi: salad tabbouleh
+
+  - en: fattoush
+    zh-TW: 阿拉伯脆餅沙拉
+    zh-CN: 阿拉伯脆饼沙拉
+    es: fattoush
+    vi: salad fattoush
+
+  - en: Greek salad
+    zh-TW: 希臘沙拉
+    zh-CN: 希腊沙拉
+    es: ensalada griega
+    vi: salad Hy Lạp
+
+  - en: Lebanese salad
+    zh-TW: 黎巴嫩沙拉
+    zh-CN: 黎巴嫩沙拉
+    es: ensalada libanesa
+    vi: salad Li-băng
+
+  - en: mushroom salad
+    zh-TW: 蘑菇沙拉
+    zh-CN: 蘑菇沙拉
+    es: ensalada de champiñones
+    vi: salad nấm
+
+  - en: cabbage salad
+    zh-TW: 高麗菜沙拉
+    zh-CN: 卷心菜沙拉
+    es: ensalada de col
+    vi: salad bắp cải
+
+  - en: quinoa salad
+    zh-TW: 藜麥沙拉
+    zh-CN: 藜麦沙拉
+    es: ensalada de quinoa
+    vi: salad diêm mạch
+
+  - en: spinach feta salad
+    zh-TW: 菠菜菲達起司沙拉
+    zh-CN: 菠菜菲达奶酪沙拉
+    es: ensalada de espinaca y queso feta
+    vi: salad rau bina và phô mai feta
+
+  - en: beet and jicama salad
+    zh-TW: 甜菜根豆薯沙拉
+    zh-CN: 甜菜根凉薯沙拉
+    es: ensalada de betabel y jícama
+    vi: salad củ dền và củ đậu
+
+  - en: orzo pesto salad
+    zh-TW: 青醬米型麵沙拉
+    zh-CN: 青酱米形面沙拉
+    es: ensalada de orzo con pesto
+    vi: salad nui orzo sốt pesto
+
+  - en: creamy pasta salad
+    zh-TW: 奶油義大利麵沙拉
+    zh-CN: 奶油意大利面沙拉
+    es: ensalada cremosa de pasta
+    vi: salad nui sốt kem
+
+  - en: chargrilled vegetables
+    zh-TW: 炭烤蔬菜
+    zh-CN: 炭烤蔬菜
+    es: verduras al carbón
+    vi: rau củ nướng than
+
+  - en: lemon cilantro squash
+    zh-TW: 檸檬香菜櫛瓜
+    zh-CN: 柠檬香菜西葫芦
+    es: calabacita con limón y cilantro
+    vi: bí ngòi chanh ngò rí
+
+  - en: roasted cauliflower
+    zh-TW: 烤花椰菜
+    zh-CN: 烤花椰菜
+    es: coliflor asada
+    vi: bông cải trắng nướng
+
+  - en: baked mashed potatoes
+    zh-TW: 焗烤馬鈴薯泥
+    zh-CN: 焗烤土豆泥
+    es: puré de papa al horno
+    vi: khoai tây nghiền đút lò
+
+  - en: Falafel platter with 3 sides
+    zh-TW: 炸鷹嘴豆餅拼盤，附 3 樣配菜
+    zh-CN: 炸鹰嘴豆丸子拼盘，附 3 样配菜
+    es: Plato de falafel con 3 acompañamientos
+    vi: Đĩa falafel với 3 món ăn kèm
+
+  - en: Any three sides except the saffron rice
+    zh-TW: 任選三樣配菜，但不要番紅花飯
+    zh-CN: 任选三样配菜，但不要藏红花饭
+    es: Tres acompañamientos cualesquiera, menos el arroz con azafrán
+    vi: Ba món ăn kèm bất kỳ, trừ cơm nghệ tây
+
+  - en: Classic hummus
+    zh-TW: 經典鷹嘴豆泥
+    zh-CN: 经典鹰嘴豆泥
+    es: Hummus clásico
+    vi: Sốt đậu gà hummus truyền thống
+
+  - en: Spinach hummus
+    zh-TW: 菠菜鷹嘴豆泥
+    zh-CN: 菠菜鹰嘴豆泥
+    es: Hummus de espinaca
+    vi: Sốt đậu gà hummus rau bina
+
+  - en: Chickpea salad
+    zh-TW: 鷹嘴豆沙拉
+    zh-CN: 鹰嘴豆沙拉
+    es: Ensalada de garbanzos
+    vi: Salad đậu gà
+
+  - en: Lentil salad
+    zh-TW: 扁豆沙拉
+    zh-CN: 扁豆沙拉
+    es: Ensalada de lentejas
+    vi: Salad đậu lăng
+
+  - en: Lemon cilantro roasted potatoes
+    zh-TW: 檸檬香菜烤馬鈴薯
+    zh-CN: 柠檬香菜烤土豆
+    es: Papas asadas con limón y cilantro
+    vi: Khoai tây nướng chanh ngò rí
+
+  - en: Fried okra
+    zh-TW: 炸秋葵
+    zh-CN: 炸秋葵
+    es: Okra frita
+    vi: Đậu bắp chiên
+
+  - en: You choose the sides yourself. The menu calls the chickpea salad, the lentil salad, the potatoes, and the okra vegan or vegetarian, and lists no meat or fish in the other salads and vegetables.
+    zh-TW: 配菜由你自己選。菜單把鷹嘴豆沙拉、扁豆沙拉、馬鈴薯和秋葵寫成純素或素食，其他沙拉和蔬菜的說明裡也沒有肉或魚。
+    zh-CN: 配菜由你自己选。菜单把鹰嘴豆沙拉、扁豆沙拉、土豆和秋葵写成纯素或素食，其他沙拉和蔬菜的说明里也没有肉或鱼。
+    es: Usted elige los acompañamientos. El menú dice que la ensalada de garbanzos, la de lentejas, las papas y la okra son veganas o vegetarianas, y no menciona carne ni pescado en las demás ensaladas y verduras.
+    vi: Bạn tự chọn món ăn kèm. Thực đơn ghi salad đậu gà, salad đậu lăng, khoai tây và đậu bắp là thuần chay hoặc chay, và không ghi thịt hay cá trong các loại salad và rau còn lại.
+
+  - en: There is a second Aladdin in Garden Oaks, at 1737 W 34th St.
+    zh-TW: Aladdin 在 Garden Oaks 有第二家店，地址是 1737 W 34th St。
+    zh-CN: Aladdin 在 Garden Oaks 有第二家店，地址是 1737 W 34th St。
+    es: Hay un segundo Aladdin en Garden Oaks, en 1737 W 34th St.
+    vi: Có quán Aladdin thứ hai ở Garden Oaks, tại 1737 W 34th St.

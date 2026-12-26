@@ -1,0 +1,43 @@
+---
+import { textIn } from '../i18n';
+import { languageAt } from '../i18n/languages';
+import { nearestBranchUrl } from '../lib/maps-link';
+import { getAllPlaces, isRestaurant } from '../lib/menus';
+import ListEntry from './ListEntry.astro';
+
+const language = languageAt(Astro.params.lang);
+const { list } = textIn(language);
+const places = await getAllPlaces(language);
+---
+
+<h2 class="visually-hidden">{list.places}</h2>
+<ul id="places" role="list">
+  {
+    places.map((place) => (
+      <ListEntry {place}>
+        {isRestaurant(place.data) ? (
+          <span class="quiet" data-distance />
+        ) : (
+          <a
+            class="nearest"
+            href={nearestBranchUrl(place.data.name)}
+            aria-label={list.findNearestOf(place.data.name)}
+            data-nearest-branch
+          >
+            {list.findNearest}
+          </a>
+        )}
+      </ListEntry>
+    ))
+  }
+</ul>
+
+<style>
+  /* Above the link that covers the entry. The padding makes it large enough for a finger. */
+  .nearest {
+    position: relative;
+    display: inline-block;
+    margin-block: -0.625rem;
+    padding-block: 0.625rem;
+  }
+</style>

@@ -1,0 +1,23 @@
+---
+import { textIn } from '../../../i18n';
+import { languageAt } from '../../../i18n/languages';
+import MenuPage from '../../../layouts/MenuPage.astro';
+import { nearestBranchUrl } from '../../../lib/maps-link';
+import { listPlacePages, type Chain } from '../../../lib/menus';
+
+export function getStaticPaths() {
+  return listPlacePages('chains');
+}
+
+interface Props {
+  place: Chain;
+}
+
+const { place } = Astro.props;
+const text = textIn(languageAt(Astro.params.lang));
+---
+
+<MenuPage {place}>
+  <p slot="address">{text.place.chainNote}</p>
+  <a slot="buttons" class="pill pill--main" href={nearestBranchUrl(place.data.name)}>{text.place.nearestBranch}</a>
+</MenuPage>

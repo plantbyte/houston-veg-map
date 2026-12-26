@@ -1,0 +1,38 @@
+# The page /assistants/ links here and fills in the fields by their IDs. Change an ID in src/lib/assistants.ts too.
+name: Suggestion for the guide
+description: A new place, a closed one, a changed menu, or a mistake
+title: 'Suggestion: '
+body:
+  - type: markdown
+    attributes:
+      value: Everyone can read this. Leave out names, home addresses, and plans.
+  - type: input
+    id: place
+    attributes:
+      label: Restaurant or chain
+    validations:
+      required: true
+  - type: input
+    id: address
+    attributes:
+      label: Address
+      description: Or "chain"
+  - type: textarea
+    id: change
+    attributes:
+      label: What is new or different?
+      description: Dish by dish, and only what the source says
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A link to the menu or article, or something like "the staff said so" or "a sign on the door"
+    validations:
+      required: true
+  - type: input
+    id: seen
+    attributes:
+      label: Date seen
+      placeholder: '2026-12-25'

@@ -1,0 +1,27 @@
+These terms cover the restaurant write-ups and dish data in src/content/, and
+their translations in src/translations/. The code has its own license, in the
+file LICENSE.
+
+Copyright (C) 2026 Houston Veg Map contributors
+
+You may share and adapt them for noncommercial purposes if you:
+
+1. give credit to "Houston Veg Map", link to these terms, and say whether you
+   made changes; and
+2. publish any adapted version that you share under these same terms, in a form
+   that others can copy and edit.
+
+You may not:
+
+1. use them commercially, which means mainly for commercial advantage or
+   payment; or
+2. use them to train, fine-tune, or test AI models, or put them into a dataset
+   for that purpose. An AI assistant may still open a page of the published site
+   to answer a person's question.
+
+They come as they are, without any warranty. Menus change, so always confirm
+with the restaurant.
+
+These terms do not cover the coordinates of the restaurants. Those come from
+OpenStreetMap, (c) OpenStreetMap contributors, under the Open Database License,
+https://www.openstreetmap.org/copyright, and from the US Census Bureau.

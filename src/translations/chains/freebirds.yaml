@@ -1,0 +1,96 @@
+texts:
+  - en: Burritos, tacos, and salads come with vegetables and guacamole instead of meat, and one bowl is marked vegan.
+    zh-TW: 捲餅、塔可和沙拉可以用蔬菜和酪梨醬代替肉，還有一款碗標示為純素。
+    zh-CN: 卷饼、塔可和沙拉可以用蔬菜和牛油果酱代替肉，还有一款碗标示为纯素。
+    es: Los burritos, los tacos y las ensaladas se piden con verduras y guacamole en lugar de carne, y un tazón está marcado como vegano.
+    vi: Burrito, taco và salad có thể dùng rau và sốt bơ guacamole thay thịt, và có một món tô được ghi là thuần chay.
+
+  - en: The loaded queso, which contains ground beef
+    zh-TW: 加料起司醬（loaded queso），裡面有牛絞肉
+    zh-CN: 加料奶酪酱（loaded queso），里面有牛肉末
+    es: El queso "loaded", que lleva carne molida de res
+    vi: Sốt phô mai loaded queso, có thịt bò xay
+
+  - en: The BBQ sauce, which contained anchovies in 2015
+    zh-TW: BBQ 醬，2015 年時含鯷魚
+    zh-CN: BBQ 酱，2015 年时含鳀鱼
+    es: La salsa BBQ, que en 2015 llevaba anchoas
+    vi: Sốt BBQ, vào năm 2015 có cá cơm
+
+  - en: The cheese, which was made with animal rennet in 2015
+    zh-TW: 起司，2015 年時使用動物凝乳酶
+    zh-CN: 奶酪，2015 年时使用动物凝乳酶
+    es: El queso, que en 2015 se hacía con cuajo animal
+    vi: Phô mai, vào năm 2015 được làm bằng men dịch vị động vật
+
+  - en: "For vegans: the ancho dressing, the ranch, the chipotle crema, and the cayenne and corn tortillas"
+    zh-TW: 純素者：ancho 辣椒醬、田園醬、chipotle 奶油醬，還有卡宴辣椒餅皮和玉米餅皮
+    zh-CN: 纯素者：ancho 辣椒酱、田园酱、chipotle 奶油酱，还有卡宴辣椒饼皮和玉米饼皮
+    es: "Para veganos: el aderezo de chile ancho, el ranch, la crema de chipotle y las tortillas de cayena y de maíz"
+    vi: "Với người ăn thuần chay: nước sốt ớt ancho, sốt ranch, sốt kem chipotle, vỏ bánh ớt cayenne và vỏ bánh bắp"
+
+  - en: Vegan bowl
+    zh-TW: 純素碗
+    zh-CN: 纯素碗
+    es: Tazón vegano
+    vi: Tô thuần chay
+
+  - en: Veggie & Guac burrito
+    zh-TW: 蔬菜酪梨醬捲餅
+    zh-CN: 蔬菜牛油果酱卷饼
+    es: Burrito de verduras y guacamole
+    vi: Burrito rau và sốt bơ guacamole
+
+  - en: If you are vegan, no cheese or sour cream, in a flour tortilla
+    zh-TW: 如果你吃純素，不要起司和酸奶油，用麵粉餅皮
+    zh-CN: 如果你吃纯素，不要奶酪和酸奶油，用面粉饼皮
+    es: Si es vegano, sin queso ni crema agria, en tortilla de harina
+    vi: Nếu ăn thuần chay, không phô mai, không kem chua, dùng vỏ bánh bột mì
+
+  - en: Veggie & Guac tacos
+    zh-TW: 蔬菜酪梨醬塔可
+    zh-CN: 蔬菜牛油果酱塔可
+    es: Tacos de verduras y guacamole
+    vi: Taco rau và sốt bơ guacamole
+
+  - en: If you are vegan, no cheese or sour cream, in flour tortillas
+    zh-TW: 如果你吃純素，不要起司和酸奶油，用麵粉餅皮
+    zh-CN: 如果你吃纯素，不要奶酪和酸奶油，用面粉饼皮
+    es: Si es vegano, sin queso ni crema agria, en tortillas de harina
+    vi: Nếu ăn thuần chay, không phô mai, không kem chua, dùng vỏ bánh bột mì
+
+  - en: Veggie & Guac salad
+    zh-TW: 蔬菜酪梨醬沙拉
+    zh-CN: 蔬菜牛油果酱沙拉
+    es: Ensalada de verduras y guacamole
+    vi: Salad rau và sốt bơ guacamole
+
+  - en: If you are vegan, no cheese, and salsa instead of dressing
+    zh-TW: 如果你吃純素，不要起司，沙拉醬換成莎莎醬
+    zh-CN: 如果你吃纯素，不要奶酪，沙拉酱换成莎莎酱
+    es: Si es vegano, sin queso, y con salsa en lugar de aderezo
+    vi: Nếu ăn thuần chay, không phô mai, dùng sốt salsa thay nước sốt salad
+
+  - en: Veggie & Guac nachos
+    zh-TW: 蔬菜酪梨醬起司玉米片
+    zh-CN: 蔬菜牛油果酱奶酪玉米片
+    es: Nachos con verduras y guacamole
+    vi: Nachos rau và sốt bơ guacamole
+
+  - en: Is there any meat in the queso?
+    zh-TW: 起司醬裡有肉嗎？
+    zh-CN: 奶酪酱里有肉吗？
+    es: ¿El queso lleva algo de carne?
+    vi: Sốt phô mai queso có thịt không?
+
+  - en: The menu doesn't say what is in the beans, the rice, and the tortillas, but others have asked. In 2015 the Vegetarian Resource Group was told that all three are made without lard or other animal products. Guides from 2023 and 2025 still call the beans, the rice, and the flour tortilla vegan.
+    zh-TW: 菜單沒有寫豆子、飯和餅皮的成分，但有人問過。2015 年，Vegetarian Resource Group 得到的答覆是，這三樣都沒有用豬油或其他動物成分。2023 年和 2025 年的指南仍然說豆子、飯和麵粉餅皮是純素。
+    zh-CN: 菜单没有写豆子、米饭和饼皮的成分，但有人问过。2015 年，Vegetarian Resource Group 得到的答复是，这三样都没有用猪油或其他动物成分。2023 年和 2025 年的指南仍然说豆子、米饭和面粉饼皮是纯素。
+    es: El menú no dice qué llevan los frijoles, el arroz y las tortillas, pero otros ya lo preguntaron. En 2015 le dijeron al Vegetarian Resource Group que los tres se hacen sin manteca ni otros productos animales. Guías de 2023 y 2025 siguen diciendo que los frijoles, el arroz y la tortilla de harina son veganos.
+    vi: Thực đơn không nói đậu, cơm và vỏ bánh có gì, nhưng đã có người hỏi. Năm 2015, Vegetarian Resource Group được trả lời rằng cả ba đều không dùng mỡ heo hay thành phần khác từ động vật. Các hướng dẫn năm 2023 và 2025 vẫn ghi đậu, cơm và vỏ bánh bột mì là thuần chay.
+
+  - en: The vegan bowl has cauliflower rice, peppers and onions, black beans, guacamole, and two salsas. It comes as it is, with no substitutions.
+    zh-TW: 純素碗有花椰菜米、甜椒和洋蔥、黑豆、酪梨醬和兩種莎莎醬。內容是固定的，不能更換。
+    zh-CN: 纯素碗有花椰菜米、甜椒和洋葱、黑豆、牛油果酱和两种莎莎酱。内容是固定的，不能更换。
+    es: El tazón vegano lleva arroz de coliflor, pimientos con cebolla, frijoles negros, guacamole y dos salsas. Viene tal cual, sin cambios.
+    vi: Tô thuần chay có cơm bông cải trắng, ớt chuông và hành tây, đậu đen, sốt bơ guacamole và hai loại sốt salsa. Món này giữ nguyên như vậy, không đổi nguyên liệu.

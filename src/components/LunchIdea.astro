@@ -1,0 +1,90 @@
+---
+import { textIn } from '../i18n';
+import { languageAt } from '../i18n/languages';
+import Plate from './Plate.astro';
+
+const { lunch } = textIn(languageAt(Astro.params.lang));
+---
+
+<section id="lunch-idea" aria-label={lunch.title} aria-busy="true">
+  <Plate id="plain" />
+  {/* The button comes before the text, so it stays under the finger while the ideas change in length. */}
+  <button class="pill" type="button">{lunch.another}</button>
+  <div aria-live="polite">
+    <p class="title">{lunch.title}</p>
+    <p class="dish"><a data-idea="dish"></a><span data-idea="choices"></span></p>
+    <p class="quiet" data-idea="place"></p>
+    <p data-idea="ask"></p>
+  </div>
+</section>
+
+<style>
+  section {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: 0.75rem;
+    align-items: center;
+    min-height: 6rem;
+    padding: 0.5rem 0.75rem;
+    border-radius: 1.25rem;
+    background: var(--soft-green);
+    font-size: 0.875rem;
+    line-height: 1.4;
+  }
+
+  section :global(.plate) {
+    --plate-size: 3.5rem;
+    --plate-tile: none;
+    padding: 0;
+  }
+
+  /* Holds its place until the script has chosen an idea, so the list below doesn't jump. */
+  [aria-busy='true'] {
+    visibility: hidden;
+  }
+
+  @media (scripting: none) {
+    section {
+      display: none;
+    }
+  }
+
+  button {
+    grid-column: 3;
+    padding-inline: 0.875rem;
+    border-color: var(--text-green);
+    background: var(--page);
+    color: var(--text-green);
+    font-size: 0.875rem;
+  }
+
+  div {
+    grid-area: 1 / 2;
+  }
+
+  .title {
+    color: var(--text-on-soft-green);
+    font-weight: 600;
+  }
+
+  .dish {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+
+  a {
+    color: var(--text);
+    font-size: 1rem;
+    font-weight: 700;
+  }
+
+  p:empty {
+    display: none;
+  }
+
+  section .quiet {
+    color: var(--text);
+  }
+</style>

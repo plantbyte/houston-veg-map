@@ -1,0 +1,16 @@
+# Copy this to src/translations/restaurants/ or src/translations/chains/, with the same file name as the place.
+# Each English text must be exactly the one in the file of the place: the intro, every warning, every dish name,
+# every "ask", every choice, and every paragraph of the write-up. Line breaks don't matter.
+# When you change the English text, its translation is no longer used until you update the text here too.
+texts:
+  - en: Dish name
+    zh-TW: 菜名
+    zh-CN: 菜名
+    es: Nombre del plato
+    vi: Tên món
+
+  - en: "For vegans: a text with a colon needs quotes"
+    zh-TW: 純素者：……
+    zh-CN: 纯素者：……
+    es: "Para veganos: ..."
+    vi: "Với người ăn thuần chay: ..."

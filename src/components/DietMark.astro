@@ -1,0 +1,45 @@
+---
+import type { Dish } from '../lib/friendly';
+
+type Props = Pick<Dish, 'diet' | 'confirmed'>;
+
+const { diet, confirmed } = Astro.props;
+---
+
+<span class:list={[diet, { unconfirmed: !confirmed }]} aria-hidden="true"></span>
+
+<style>
+  /* A dot in a box is the vegetarian mark on Indian menus and packages. */
+  span {
+    flex: none;
+    display: grid;
+    place-content: center;
+    width: 1.25rem;
+    height: 1.25rem;
+    margin-top: 0.125rem;
+    border: 2px solid var(--text-green);
+    border-radius: 0.3125rem;
+    color: var(--text-green);
+    font-size: 0.8125rem;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  .vegetarian::before {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background: currentColor;
+    content: '';
+  }
+
+  .vegan::before {
+    content: 'V';
+  }
+
+  .unconfirmed {
+    border-style: dashed;
+    border-color: var(--text-quiet);
+    color: var(--text-quiet);
+  }
+</style>

@@ -1,0 +1,43 @@
+---
+import GoogleCard from '../../../components/GoogleCard.astro';
+import { GOOGLE_MAPS_KEY } from '../../../config';
+import { textIn } from '../../../i18n';
+import { languageAt } from '../../../i18n/languages';
+import MenuPage from '../../../layouts/MenuPage.astro';
+import { formatAddress, googleDirectionsUrl, googleMapsUrl } from '../../../lib/maps-link';
+import { listPlacePages, type Restaurant } from '../../../lib/menus';
+
+export function getStaticPaths() {
+  return listPlacePages('restaurants');
+}
+
+interface Props {
+  place: Restaurant;
+}
+
+const { place } = Astro.props;
+const { data } = place;
+const text = textIn(languageAt(Astro.params.lang)).place;
+---
+
+<MenuPage {place}>
+  <p slot="address">{formatAddress(data)}</p>
+  <Fragment slot="buttons">
+    <a class="pill pill--main" href={googleDirectionsUrl(data)}>{text.directions}</a>
+    <a class="pill" href={googleMapsUrl(data)}>{text.photosAndReviews}</a>
+    {data.website && <a class="pill" href={data.website}>{text.website}</a>}
+  </Fragment>
+  {
+    GOOGLE_MAPS_KEY && (
+      <section slot="photos" aria-label={text.googlePhotos}>
+        <GoogleCard place={data} />
+      </section>
+    )
+  }
+</MenuPage>
+
+<script>
+  import { showGoogleCards } from '../../../scripts/google-cards';
+
+  showGoogleCards();
+</script>

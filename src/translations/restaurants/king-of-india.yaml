@@ -1,0 +1,126 @@
+texts:
+  - en: An Indian restaurant that also serves meat, with almost 20 vegetarian mains in a section of their own.
+    zh-TW: 印度餐廳，也賣肉，有將近 20 道素食主菜自成一區。
+    zh-CN: 印度餐厅，也卖肉，有将近 20 道素食主菜自成一区。
+    es: Un restaurante indio que también sirve carne, con casi 20 platos fuertes vegetarianos en su propia sección.
+    vi: Nhà hàng Ấn Độ có bán cả thịt, với gần 20 món chính chay ở một mục riêng.
+
+  - en: "For vegans: ghee, cream, and paneer. The menu doesn't show which dishes are vegan"
+    zh-TW: 純素者：印度酥油（ghee）、鮮奶油和印度起司（paneer）。菜單沒有標出哪些菜是純素
+    zh-CN: 纯素者：印度酥油（ghee）、鲜奶油和印度奶酪（paneer）。菜单没有标出哪些菜是纯素
+    es: "Para veganos: el ghee, la crema y el paneer. El menú no indica qué platos son veganos"
+    vi: "Với người ăn thuần chay: bơ ghee, kem và phô mai paneer. Thực đơn không ghi món nào là thuần chay"
+
+  - en: Mixed vegetable curry
+    zh-TW: 什錦蔬菜咖哩
+    zh-CN: 什锦蔬菜咖喱
+    es: Curry de verduras mixtas
+    vi: Cà ri rau củ thập cẩm
+
+  - en: Saag paneer
+    zh-TW: 菠菜印度起司咖哩（Saag paneer）
+    zh-CN: 菠菜印度奶酪咖喱（Saag paneer）
+    es: Saag paneer (queso en salsa de espinaca)
+    vi: Phô mai paneer sốt rau bina (saag paneer)
+
+  - en: Mattar paneer
+    zh-TW: 豌豆印度起司咖哩（Mattar paneer）
+    zh-CN: 豌豆印度奶酪咖喱（Mattar paneer）
+    es: Mattar paneer (queso con chícharos)
+    vi: Phô mai paneer với đậu Hà Lan (mattar paneer)
+
+  - en: Paneer tikka masala
+    zh-TW: 印度起司提卡瑪薩拉咖哩
+    zh-CN: 印度奶酪提卡玛萨拉咖喱
+    es: Paneer tikka masala
+    vi: Phô mai paneer tikka masala
+
+  - en: Aloo gobi mattar
+    zh-TW: 馬鈴薯花椰菜豌豆咖哩（Aloo gobi mattar）
+    zh-CN: 土豆花椰菜豌豆咖喱（Aloo gobi mattar）
+    es: Aloo gobi mattar (papa, coliflor y chícharos)
+    vi: Cà ri khoai tây, bông cải trắng và đậu Hà Lan (aloo gobi mattar)
+
+  - en: Channa masala
+    zh-TW: 香料鷹嘴豆咖哩
+    zh-CN: 香料鹰嘴豆咖喱
+    es: Chana masala (curry de garbanzos)
+    vi: Cà ri đậu gà chana masala
+
+  - en: Dal makhani
+    zh-TW: 奶油黑扁豆咖哩（Dal makhani）
+    zh-CN: 奶油黑扁豆咖喱（Dal makhani）
+    es: Dal makhani (lentejas negras cremosas)
+    vi: Đậu lăng đen sốt kem dal makhani
+
+  - en: Yellow dal tarka
+    zh-TW: 爆香黃扁豆咖哩（Dal tarka）
+    zh-CN: 爆香黄扁豆咖喱（Dal tarka）
+    es: Dal tarka amarillo (lentejas con especias)
+    vi: Đậu lăng vàng dal tarka
+
+  - en: Baingan bharta (eggplant)
+    zh-TW: 香料茄子泥咖哩（Baingan bharta）
+    zh-CN: 香料茄子泥咖喱（Baingan bharta）
+    es: Baingan bharta (berenjena)
+    vi: Baingan bharta (cà tím)
+
+  - en: Malai kofta
+    zh-TW: 奶油醬丸子咖哩（Malai kofta）
+    zh-CN: 奶油酱丸子咖喱（Malai kofta）
+    es: Malai kofta (albóndigas vegetarianas en salsa cremosa)
+    vi: Malai kofta (viên chay sốt kem)
+
+  - en: Chilly paneer
+    zh-TW: 香辣印度起司（Chilly paneer）
+    zh-CN: 香辣印度奶酪（Chilly paneer）
+    es: Paneer con chile (Chilly paneer)
+    vi: Phô mai paneer xào ớt (chilly paneer)
+
+  - en: Vegetable biryani
+    zh-TW: 蔬菜印度香飯
+    zh-CN: 蔬菜印度香饭
+    es: Biryani de verduras
+    vi: Cơm biryani rau củ
+
+  - en: Vegetarian thali for two
+    zh-TW: 雙人素食定食拼盤（Thali）
+    zh-CN: 双人素食定食拼盘（Thali）
+    es: Thali vegetariano para dos
+    vi: Thali chay cho hai người
+
+  - en: Vegetable samosas
+    zh-TW: 印度蔬菜咖哩餃
+    zh-CN: 印度蔬菜咖喱角
+    es: Samosas de verduras
+    vi: Bánh samosa rau củ
+
+  - en: Onion bhaji
+    zh-TW: 印度炸洋蔥餅（Bhaji）
+    zh-CN: 印度炸洋葱饼（Bhaji）
+    es: Bhaji de cebolla
+    vi: Hành tây chiên bột bhaji
+
+  - en: Paneer pakora
+    zh-TW: 印度炸起司（Paneer pakora）
+    zh-CN: 印度炸奶酪（Paneer pakora）
+    es: Pakora de paneer
+    vi: Phô mai paneer chiên bột pakora
+
+  - en: Gobi Manchurian
+    zh-TW: 印度中式香辣花椰菜（Gobi Manchurian）
+    zh-CN: 印度中式香辣花椰菜（Gobi Manchurian）
+    es: Gobi manchurian (coliflor picante)
+    vi: Bông cải trắng sốt cay gobi Manchurian
+
+  - en: The dishes come from the menu on the restaurant's own website. This page doesn't link to it, because on December 25, 2026 it showed casino ads that don't seem to be from the restaurant.
+    zh-TW: 這些菜來自餐廳自己網站上的菜單。這一頁沒有放網站連結，因為 2026 年 12 月 25 日看的時候，網站上有賭場廣告，看起來不是餐廳放的。
+    zh-CN: 这些菜来自餐厅自己网站上的菜单。这一页没有放网站链接，因为 2026 年 12 月 25 日看的时候，网站上有赌场广告，看起来不是餐厅放的。
+    es: Los platos vienen del menú del sitio web del propio restaurante. Esta página no lo enlaza porque el 25 de diciembre de 2026 mostraba anuncios de casinos que no parecen ser del restaurante.
+    vi: Các món này lấy từ thực đơn trên trang web của chính nhà hàng. Trang này không dẫn liên kết đến đó, vì ngày 25 tháng 12 năm 2026 trang web hiện quảng cáo sòng bạc, có vẻ không phải của nhà hàng.
+
+  - en: That menu lists no prices or hours, so call 281-758-5410 before you go.
+    zh-TW: 那份菜單沒有寫價錢和營業時間，去之前請先打 281-758-5410。
+    zh-CN: 那份菜单没有写价钱和营业时间，去之前请先打 281-758-5410。
+    es: Ese menú no indica precios ni horario, así que llame al 281-758-5410 antes de ir.
+    vi: Thực đơn đó không ghi giá hay giờ mở cửa, nên hãy gọi 281-758-5410 trước khi đi.

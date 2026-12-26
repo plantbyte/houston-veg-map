@@ -1,0 +1,108 @@
+texts:
+  - en: A buffet with enough vegetable dishes for a full meal, but ask about the rice and the soup.
+    zh-TW: 自助餐，蔬菜類多到可以吃一頓正餐，但要問清楚飯和湯。
+    zh-CN: 自助餐，蔬菜类多到可以吃一顿正餐，但要问清楚米饭和汤。
+    es: Un bufé con suficientes platos de verduras para una comida completa, pero pregunte por el arroz y la sopa.
+    vi: Quán buffet có đủ món rau cho một bữa no, nhưng hãy hỏi về cơm và súp.
+
+  - en: Rice and soup. The website doesn't say whether they are made with meat broth
+    zh-TW: 飯和湯。網站沒有說是不是用肉湯做的
+    zh-CN: 米饭和汤。网站没有说是不是用肉汤做的
+    es: El arroz y la sopa. El sitio web no dice si se preparan con caldo de carne
+    vi: Cơm và súp. Trang web không nói có nấu bằng nước dùng thịt hay không
+
+  - en: "For vegans: yogurt, the spinach with feta, and the honey syrup on the baklava"
+    zh-TW: 純素者：優格、菠菜配菲達起司，還有果仁蜜餅上的蜂蜜糖漿
+    zh-CN: 纯素者：酸奶、菠菜配菲达奶酪，还有果仁蜜饼上的蜂蜜糖浆
+    es: "Para veganos: el yogur, la espinaca con queso feta y el almíbar de miel de la baklava"
+    vi: "Với người ăn thuần chay: sữa chua, món rau bina với phô mai feta và si-rô mật ong trên bánh baklava"
+
+  - en: Falafel
+    zh-TW: 炸鷹嘴豆餅
+    zh-CN: 炸鹰嘴豆丸子
+    es: Falafel
+    vi: Falafel (đậu gà viên chiên)
+
+  - en: Okra in tomato sauce
+    zh-TW: 番茄醬燉秋葵
+    zh-CN: 番茄酱炖秋葵
+    es: Okra en salsa de tomate
+    vi: Đậu bắp sốt cà chua
+
+  - en: Eggplant with pomegranate molasses
+    zh-TW: 石榴糖蜜茄子
+    zh-CN: 石榴糖蜜茄子
+    es: Berenjena con melaza de granada
+    vi: Cà tím với mật lựu
+
+  - en: Italian green beans in tomato sauce
+    zh-TW: 番茄醬燉義大利四季豆
+    zh-CN: 番茄酱炖意大利四季豆
+    es: Ejotes italianos en salsa de tomate
+    vi: Đậu que Ý sốt cà chua
+
+  - en: Rice with lentils
+    zh-TW: 扁豆飯
+    zh-CN: 扁豆饭
+    es: Arroz con lentejas
+    vi: Cơm đậu lăng
+
+  - en: Is the rice cooked without meat broth?
+    zh-TW: 飯煮的時候沒有用肉湯嗎？
+    zh-CN: 米饭煮的时候没有用肉汤吗？
+    es: ¿El arroz se cocina sin caldo de carne?
+    vi: Cơm có được nấu không dùng nước dùng thịt không?
+
+  - en: Lentil soup
+    zh-TW: 扁豆湯
+    zh-CN: 扁豆汤
+    es: Sopa de lentejas
+    vi: Súp đậu lăng
+
+  - en: Is the soup made without meat broth?
+    zh-TW: 湯裡沒有用肉湯嗎？
+    zh-CN: 汤里没有用肉汤吗？
+    es: ¿La sopa se prepara sin caldo de carne?
+    vi: Súp có được nấu không dùng nước dùng thịt không?
+
+  - en: Mixed grilled vegetables
+    zh-TW: 綜合烤蔬菜
+    zh-CN: 混合烤蔬菜
+    es: Verduras mixtas a la parrilla
+    vi: Rau củ nướng thập cẩm
+
+  - en: Hummus
+    zh-TW: 鷹嘴豆泥
+    zh-CN: 鹰嘴豆泥
+    es: Hummus
+    vi: Sốt đậu gà hummus
+
+  - en: Baba ghanouge
+    zh-TW: 烤茄子泥
+    zh-CN: 烤茄子泥
+    es: Baba ganoush (crema de berenjena)
+    vi: Sốt cà tím nướng baba ghanoush
+
+  - en: Tabouli
+    zh-TW: 荷蘭芹碎麥沙拉
+    zh-CN: 欧芹碎麦沙拉
+    es: Tabulé
+    vi: Salad tabbouleh (mùi tây và lúa mì)
+
+  - en: Veggie grape leaves
+    zh-TW: 素葡萄葉捲
+    zh-CN: 素葡萄叶卷
+    es: Hojas de parra rellenas vegetarianas
+    vi: Lá nho cuốn chay
+
+  - en: Baklava
+    zh-TW: 果仁蜜餅
+    zh-CN: 果仁蜜饼
+    es: Baklava
+    vi: Bánh baklava
+
+  - en: Some dishes on the menu have a leaf next to them, but the website never says what the leaf means. This list goes by the ingredients instead.
+    zh-TW: 菜單上有些菜旁邊有葉子圖案，但網站沒有說明葉子代表什麼。所以這份清單是看食材整理的。
+    zh-CN: 菜单上有些菜旁边有叶子图案，但网站没有说明叶子代表什么。所以这份清单是看食材整理的。
+    es: Algunos platos del menú tienen una hoja al lado, pero el sitio web nunca explica qué significa. Por eso esta lista se basa en los ingredientes.
+    vi: Một số món trong thực đơn có hình chiếc lá bên cạnh, nhưng trang web không giải thích chiếc lá nghĩa là gì. Vì vậy danh sách này dựa vào nguyên liệu.

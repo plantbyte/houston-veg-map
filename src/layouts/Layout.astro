@@ -1,0 +1,215 @@
+---
+import '@fontsource/be-vietnam-pro/400.css';
+import '@fontsource/be-vietnam-pro/600.css';
+import '@fontsource/be-vietnam-pro/700.css';
+import boldFontUrl from '@fontsource/be-vietnam-pro/files/be-vietnam-pro-latin-700-normal.woff2?url';
+import fontUrl from '@fontsource/be-vietnam-pro/files/be-vietnam-pro-latin-400-normal.woff2?url';
+import '../styles/global.css';
+import LanguageMenu from '../components/LanguageMenu.astro';
+import NoAiTraining from '../components/NoAiTraining.astro';
+import { REPOSITORY, SITE_NAME } from '../config';
+import { textIn } from '../i18n';
+import { ENGLISH, LANGUAGES, languageAt } from '../i18n/languages';
+import { pageAt, pagePath, withBase } from '../lib/paths';
+
+interface Props {
+  title?: string;
+  description?: string;
+  /** Makes room for a map next to the list. */
+  isWide?: boolean;
+}
+
+const language = languageAt(Astro.params.lang);
+const { layout } = textIn(language);
+const { title, description = layout.description, isWide = false } = Astro.props;
+const fullTitle = title ? `${title} | ${SITE_NAME}` : SITE_NAME;
+const page = pageAt(Astro.url.pathname, language);
+
+const links = [
+  { label: layout.map, page: 'map/', keepsFilters: true },
+  { label: layout.about, page: 'about/', keepsFilters: false },
+];
+---
+
+<!doctype html>
+<html lang={language.code}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <NoAiTraining />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <link rel="icon" type="image/svg+xml" href={withBase('favicon.svg')} />
+    {/* Search engines need full addresses, and only the published site has one. */}
+    {
+      Astro.site &&
+        LANGUAGES.map((alternate) => (
+          <link rel="alternate" hreflang={alternate.code} href={new URL(pagePath(alternate, page), Astro.site)} />
+        ))
+    }
+    {/* Loads the font before the first paint, so the text doesn't change width and jump. */}
+    <link rel="preload" href={fontUrl} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={boldFontUrl} as="font" type="font/woff2" crossorigin />
+  </head>
+  <body class:list={{ wide: isWide }}>
+    <a class="skip-link" href="#content">{layout.skipToContent}</a>
+    <header class="site-header">
+      <a class="site-name" href={pagePath(language)}>
+        <img src={withBase('favicon.svg')} alt="" width="28" height="28" />
+        {SITE_NAME}
+      </a>
+      <nav aria-label={layout.mainMenu}>
+        {
+          links.map((link) => (
+            <a
+              href={pagePath(language, link.page)}
+              data-keeps-filters={link.keepsFilters}
+              aria-current={link.page === page ? 'page' : undefined}
+            >
+              {link.label}
+            </a>
+          ))
+        }
+      </nav>
+      <LanguageMenu />
+    </header>
+    <main id="content">
+      {
+        !language.isChecked && (
+          <p class="unchecked">
+            {layout.uncheckedTranslation}{' '}
+            <a href={pagePath(ENGLISH, page)} data-keeps-filters="true">
+              {layout.toEnglishPage}
+            </a>
+          </p>
+        )
+      }
+      <slot />
+    </main>
+    <footer class="quiet">
+      <p>{layout.confirmWithStaff}</p>
+      <p>{layout.noAiTraining}</p>
+      <p>
+        <a href={pagePath(language, 'about/')}>{layout.about}</a>
+      </p>
+      <p>
+        <a href={pagePath(ENGLISH, 'assistants/')} lang="en" hreflang="en">For AI assistants</a>
+      </p>
+      {
+        REPOSITORY && (
+          <p>
+            <a href={`https://github.com/${REPOSITORY}`}>{layout.sourceCode}</a>
+          </p>
+        )
+      }
+      <p>
+        {layout.mapData} © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>
+      </p>
+    </footer>
+  </body>
+</html>
+
+<style>
+  .site-header,
+  main,
+  footer {
+    width: min(100% - 2rem, var(--page-width, 60rem));
+    margin-inline: auto;
+  }
+
+  .wide {
+    --page-width: 80rem;
+  }
+
+  .site-header {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding-block: 0.375rem;
+  }
+
+  .site-name {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: var(--touch-target);
+    margin-right: auto;
+    color: var(--text);
+    font-size: 1.0625rem;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  /* The button has room around its text, so this lines the text up with the edge of the page. */
+  .site-header > :global(details) {
+    margin-right: -1rem;
+  }
+
+  nav {
+    display: flex;
+    gap: 0.25rem;
+  }
+
+  nav a {
+    display: grid;
+    place-content: center;
+    min-height: var(--touch-target);
+    padding-inline: 0.875rem;
+    border-radius: 99rem;
+    color: var(--text);
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  nav a:hover,
+  nav a[aria-current] {
+    background: var(--soft);
+  }
+
+  /* On a phone, the list has its own button to the map, and the footer has the link to the About page. */
+  @media (max-width: 40rem) {
+    nav {
+      display: none;
+    }
+  }
+
+  .unchecked {
+    max-width: none;
+    margin-bottom: 0.625rem;
+    padding-left: 0.625rem;
+    border-left: 3px solid var(--yellow);
+    font-size: 0.8125rem;
+  }
+
+  .unchecked a,
+  footer a {
+    display: inline-block;
+    padding-block: 0.25rem;
+  }
+
+  .skip-link {
+    position: absolute;
+    z-index: 4;
+    inset: 0.5rem auto auto 0.5rem;
+    padding: 0.5rem 1rem;
+    background: var(--page);
+  }
+
+  .skip-link:not(:focus) {
+    clip-path: inset(50%);
+  }
+
+  footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.5rem;
+    margin-top: 3rem;
+    /* Leaves room for the button that floats over the list on a phone. */
+    padding-block: 1.25rem 5rem;
+    border-top: 1px solid var(--line);
+    font-size: 0.875rem;
+  }
+
+</style>

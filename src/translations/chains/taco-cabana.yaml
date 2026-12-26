@@ -1,0 +1,108 @@
+texts:
+  - en: Choose black beans instead of refried beans, and there is enough to eat here.
+    zh-TW: 選黑豆，不要選豆泥，這裡就有足夠的東西可以吃。
+    zh-CN: 选黑豆，不要选豆泥，这里就有足够的东西可以吃。
+    es: Elija frijoles negros en lugar de refritos, y aquí hay suficiente para comer.
+    vi: Chọn đậu đen thay vì đậu nghiền thì ở đây có đủ món để ăn.
+
+  - en: Refried beans, including the bean and cheese taco and nachos. They are not marked vegetarian
+    zh-TW: 豆泥，包括豆泥起司塔可和玉米片。它們沒有標為素食
+    zh-CN: 豆泥，包括豆泥奶酪塔可和玉米片。它们没有标为素食
+    es: Los frijoles refritos, también en el taco de frijoles con queso y en los nachos. No están marcados como vegetarianos
+    vi: Đậu nghiền, kể cả trong taco đậu phô mai và nachos. Chúng không được ghi là món chay
+
+  - en: Black bean tacos and Tex-Mex enchilada sauce, which are not marked vegetarian either
+    zh-TW: 黑豆塔可和 Tex-Mex 安吉拉捲醬，也沒有標為素食
+    zh-CN: 黑豆塔可和 Tex-Mex 安吉拉卷酱，也没有标为素食
+    es: Los tacos de frijoles negros y la salsa Tex-Mex para enchiladas, que tampoco están marcados como vegetarianos
+    vi: Taco đậu đen và sốt enchilada Tex-Mex, cũng không được ghi là món chay
+
+  - en: The shared fryer, used for the chips, enchiladas, salad strips, and desserts
+    zh-TW: 共用的油鍋，用來炸玉米片、安吉拉捲、沙拉脆條和甜點
+    zh-CN: 共用的油锅，用来炸玉米片、安吉拉卷、沙拉脆条和甜点
+    es: La freidora compartida, que se usa para los totopos, las enchiladas, las tiritas de la ensalada y los postres
+    vi: Chảo chiên dùng chung cho bánh bắp, enchilada, sợi giòn trong salad và món tráng miệng
+
+  - en: Cheese quesadilla
+    zh-TW: 起司墨西哥烤餅
+    zh-CN: 奶酪墨西哥烤饼
+    es: Quesadilla de queso
+    vi: Bánh quesadilla phô mai
+
+  - en: Cheese enchiladas
+    zh-TW: 起司安吉拉捲
+    zh-CN: 奶酪安吉拉卷
+    es: Enchiladas de queso
+    vi: Enchilada phô mai
+
+  - en: Green sauce or queso on top, not the Tex-Mex sauce
+    zh-TW: 上面淋綠醬或起司醬，不要 Tex-Mex 醬
+    zh-CN: 上面淋绿酱或奶酪酱，不要 Tex-Mex 酱
+    es: Con salsa verde o queso encima, no la salsa Tex-Mex
+    vi: Rưới sốt xanh hoặc sốt phô mai queso, không dùng sốt Tex-Mex
+
+  - en: Cabana Salad with salsa ranch
+    zh-TW: Cabana 沙拉配莎莎田園醬
+    zh-CN: Cabana 沙拉配莎莎田园酱
+    es: Ensalada Cabana con aderezo ranch de salsa
+    vi: Salad Cabana với sốt salsa ranch
+
+  - en: No meat
+    zh-TW: 不要肉
+    zh-CN: 不要肉
+    es: Sin carne
+    vi: Không thịt
+
+  - en: Cabana Bowl with black beans
+    zh-TW: Cabana 碗，配黑豆
+    zh-CN: Cabana 碗，配黑豆
+    es: Tazón Cabana con frijoles negros
+    vi: Tô Cabana với đậu đen
+
+  - en: Can you make it without meat?
+    zh-TW: 可以做成不加肉的嗎？
+    zh-CN: 可以做成不加肉的吗？
+    es: ¿Lo pueden preparar sin carne?
+    vi: Có thể làm món này không thịt không?
+
+  - en: Rice
+    zh-TW: 飯
+    zh-CN: 米饭
+    es: Arroz
+    vi: Cơm
+
+  - en: Black beans
+    zh-TW: 黑豆
+    zh-CN: 黑豆
+    es: Frijoles negros
+    vi: Đậu đen
+
+  - en: Chips with queso or guacamole
+    zh-TW: 玉米片配起司醬或酪梨醬
+    zh-CN: 玉米片配奶酪酱或牛油果酱
+    es: Totopos con queso o guacamole
+    vi: Bánh bắp chiên với sốt phô mai queso hoặc sốt bơ guacamole
+
+  - en: Sopapillas
+    zh-TW: 墨西哥炸泡餅
+    zh-CN: 墨西哥炸泡饼
+    es: Sopapillas
+    vi: Bánh phồng chiên sopapilla
+
+  - en: Churros
+    zh-TW: 吉拿棒
+    zh-CN: 西班牙油条（吉事果）
+    es: Churros
+    vi: Bánh churros
+
+  - en: This comes from a guide dated January 2025, which was still on the website in December 2026. It says that nothing is certified vegetarian and that anything may contain traces of animal ingredients.
+    zh-TW: 這些資料來自一份 2025 年 1 月的指南，2026 年 12 月時還放在網站上。指南說沒有任何餐點經過素食認證，而且所有餐點都可能含有微量動物成分。
+    zh-CN: 这些资料来自一份 2025 年 1 月的指南，2026 年 12 月时还放在网站上。指南说没有任何餐点经过素食认证，而且所有餐点都可能含有微量动物成分。
+    es: Esto viene de una guía de enero de 2025 que seguía en el sitio web en diciembre de 2026. Dice que nada tiene certificación vegetariana y que todo puede contener trazas de ingredientes animales.
+    vi: Thông tin này lấy từ một hướng dẫn đề tháng 1 năm 2025, vẫn còn trên trang web vào tháng 12 năm 2026. Hướng dẫn nói rằng không món nào được chứng nhận chay và món nào cũng có thể có dấu vết thành phần từ động vật.
+
+  - en: At breakfast, the egg and cheese, potato and egg, and potato a la Mexicana tacos are marked vegetarian too.
+    zh-TW: 早餐時段，雞蛋起司、馬鈴薯雞蛋和墨西哥風馬鈴薯（potato a la Mexicana）塔可也標為素食。
+    zh-CN: 早餐时段，鸡蛋奶酪、土豆鸡蛋和墨西哥风土豆（potato a la Mexicana）塔可也标为素食。
+    es: En el desayuno, los tacos de huevo con queso, de papa con huevo y de papa a la mexicana también están marcados como vegetarianos.
+    vi: Vào bữa sáng, taco trứng phô mai, taco khoai tây trứng và taco khoai tây kiểu Mexico cũng được ghi là món chay.

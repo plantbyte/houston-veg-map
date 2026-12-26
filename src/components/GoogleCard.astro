@@ -1,0 +1,34 @@
+---
+import { textIn } from '../i18n';
+import { languageAt } from '../i18n/languages';
+import { googleMapsUrl, type MapsPlace } from '../lib/maps-link';
+
+interface Props {
+  place: MapsPlace;
+}
+
+const { place } = Astro.props;
+const text = textIn(languageAt(Astro.params.lang)).place;
+---
+
+<div
+  class="google-card"
+  data-google-place-id={place.googlePlaceId}
+  data-limit-reached={text.photoLimitReached}
+  data-paused={text.photosPaused}
+>
+  <a href={googleMapsUrl(place)}>{text.photosAndReviews}</a>
+</div>
+
+<style>
+  .google-card {
+    max-width: 25rem;
+  }
+
+  /* The height keeps the page from jumping when the photos arrive. */
+  .google-card :global(gmp-place-details) {
+    min-height: 28.125rem;
+    border: 1px solid var(--line);
+    border-radius: 1rem;
+  }
+</style>

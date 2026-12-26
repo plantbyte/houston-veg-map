@@ -1,0 +1,16 @@
+Houston Veg Map
+Copyright (C) 2026 Houston Veg Map contributors
+
+The code in this repository is free software: you can redistribute it and/or
+modify it under the terms of version 3 of the GNU Affero General Public License
+as published by the Free Software Foundation. See the file LICENSE. It comes
+without any warranty, to the extent permitted by applicable law.
+
+Additional permissions under section 7 of that license:
+
+- You may combine the code with the Google Maps JavaScript API and its Places UI
+  Kit, and convey the result. The license does not require you to provide the
+  source code of those Google services.
+- You may convey the code together with the restaurant write-ups, dish data, and
+  translations in src/content/ and src/translations/. They are not part of the
+  code and have their own terms, in the file LICENSE-CONTENT.

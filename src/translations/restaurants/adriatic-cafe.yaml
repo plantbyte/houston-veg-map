@@ -1,0 +1,108 @@
+texts:
+  - en: An Italian restaurant with plenty of pasta and pizza without meat. Ask about the marinara sauce.
+    zh-TW: 義大利餐廳，有很多無肉的義大利麵和披薩。請問清楚番茄醬（marinara）的做法。
+    zh-CN: 意大利餐厅，有很多无肉的意大利面和披萨。请问清楚番茄酱（marinara）的做法。
+    es: Un restaurante italiano con muchas pastas y pizzas sin carne. Pregunte por la salsa marinara.
+    vi: Nhà hàng Ý có nhiều món mì Ý và pizza không thịt. Hãy hỏi về sốt cà chua marinara.
+
+  - en: The Caesar dressing, which often contains anchovies
+    zh-TW: 凱薩醬，常常含鯷魚
+    zh-CN: 凯撒酱，常常含鳀鱼
+    es: El aderezo César, que muchas veces lleva anchoas
+    vi: Nước sốt Caesar, thường có cá cơm
+
+  - en: Parmesan, if you avoid animal rennet
+    zh-TW: 帕瑪森起司，如果你不吃動物凝乳酶
+    zh-CN: 帕玛森奶酪，如果你不吃动物凝乳酶
+    es: El queso parmesano, si evita el cuajo animal
+    vi: Phô mai Parmesan, nếu bạn tránh men dịch vị động vật
+
+  - en: Vegetarian pizza
+    zh-TW: 素食披薩
+    zh-CN: 素食披萨
+    es: Pizza vegetariana
+    vi: Pizza chay
+
+  - en: Margherita pizza
+    zh-TW: 瑪格麗特披薩
+    zh-CN: 玛格丽特披萨
+    es: Pizza margarita
+    vi: Pizza margherita
+
+  - en: Linguine primavera
+    zh-TW: 田園蔬菜細扁麵（Linguine primavera）
+    zh-CN: 田园蔬菜细扁面（Linguine primavera）
+    es: Linguine primavera con verduras
+    vi: Mì linguine primavera với rau củ
+
+  - en: Tortellini Alfredo
+    zh-TW: 奶油白醬義大利餛飩（Tortellini）
+    zh-CN: 奶油白酱意大利馄饨（Tortellini）
+    es: Tortellini Alfredo
+    vi: Tortellini sốt kem Alfredo
+
+  - en: Spinach ravioli
+    zh-TW: 菠菜義大利餃
+    zh-CN: 菠菜意式饺子
+    es: Ravioles de espinaca
+    vi: Ravioli rau bina
+
+  - en: Is the marinara made without meat?
+    zh-TW: 番茄醬（marinara）裡沒有加肉嗎？
+    zh-CN: 番茄酱（marinara）里没有加肉吗？
+    es: ¿La salsa marinara se prepara sin carne?
+    vi: Sốt cà chua marinara có được làm không có thịt không?
+
+  - en: Cheese ravioli
+    zh-TW: 起司義大利餃
+    zh-CN: 奶酪意式饺子
+    es: Ravioles de queso
+    vi: Ravioli phô mai
+
+  - en: Eggplant parmigiana
+    zh-TW: 焗烤茄子
+    zh-CN: 焗烤茄子
+    es: Berenjena a la parmesana
+    vi: Cà tím đút lò phô mai
+
+  - en: Manicotti
+    zh-TW: 義大利起司捲（Manicotti）
+    zh-CN: 意大利奶酪卷（Manicotti）
+    es: Manicotti
+    vi: Mì ống nhồi manicotti
+
+  - en: Baked ziti
+    zh-TW: 焗烤通心麵（Ziti）
+    zh-CN: 焗烤通心粉（Ziti）
+    es: Ziti al horno
+    vi: Mì ống ziti đút lò
+
+  - en: Veggie calzone
+    zh-TW: 蔬菜披薩餃（Calzone）
+    zh-CN: 蔬菜披萨饺（Calzone）
+    es: Calzone de verduras
+    vi: Bánh calzone rau củ
+
+  - en: Mozzarella caprese
+    zh-TW: 番茄莫札瑞拉起司沙拉（Caprese）
+    zh-CN: 番茄马苏里拉奶酪沙拉（Caprese）
+    es: Caprese con mozzarella
+    vi: Caprese phô mai mozzarella
+
+  - en: Bruschetta
+    zh-TW: 義式烤麵包片（Bruschetta）
+    zh-CN: 意式烤面包片（Bruschetta）
+    es: Bruschetta
+    vi: Bánh mì nướng bruschetta
+
+  - en: Only the vegetarian pizza has the word in its name. The other dishes are here because the menu lists no meat or fish in them. You can have the ravioli with Alfredo sauce instead of marinara.
+    zh-TW: 只有素食披薩的名稱裡有「素食」。其他幾道也列在這裡，是因為菜單上沒有寫到肉或魚。義大利餃的番茄醬可以換成 Alfredo 白醬。
+    zh-CN: 只有素食披萨的名称里有“素食”。其他几道也列在这里，是因为菜单上没有写到肉或鱼。意式饺子的番茄酱可以换成 Alfredo 白酱。
+    es: Solo la pizza vegetariana lleva esa palabra en el nombre. Los demás platos están aquí porque el menú no menciona carne ni pescado en ellos. Puede pedir los ravioles con salsa Alfredo en lugar de marinara.
+    vi: Chỉ có pizza chay mang chữ đó trong tên. Các món khác có ở đây vì thực đơn không ghi thịt hay cá trong món. Bạn có thể gọi ravioli với sốt Alfredo thay cho sốt marinara.
+
+  - en: It is open every day from 11 AM to 9 PM, and until 10 PM on Fridays and Saturdays.
+    zh-TW: 每天上午 11:00 到晚上 9:00 營業，星期五和星期六到晚上 10:00。
+    zh-CN: 每天上午 11:00 到晚上 9:00 营业，星期五和星期六到晚上 10:00。
+    es: Abre todos los días de 11 a. m. a 9 p. m., y hasta las 10 p. m. los viernes y sábados.
+    vi: Quán mở cửa mỗi ngày từ 11 giờ sáng đến 9 giờ tối, thứ Sáu và thứ Bảy đến 10 giờ tối.

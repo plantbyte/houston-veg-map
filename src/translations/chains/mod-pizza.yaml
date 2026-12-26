@@ -1,0 +1,90 @@
+texts:
+  - en: One price for as many toppings as you like, including plant-based cheese and sausage.
+    zh-TW: 一個價錢，配料隨你加，也有植物起司和植物香腸。
+    zh-CN: 一个价钱，配料随你加，也有植物奶酪和植物香肠。
+    es: Un solo precio con todos los ingredientes que quiera, incluidos queso y salchicha vegetales.
+    vi: Một giá cho bao nhiêu loại nhân cũng được, kể cả phô mai và xúc xích thực vật.
+
+  - en: Caesar salad. Its dressing contains anchovies
+    zh-TW: 凱薩沙拉，醬裡有鯷魚
+    zh-CN: 凯撒沙拉，酱里有鳀鱼
+    es: La ensalada César. Su aderezo lleva anchoas
+    vi: Salad Caesar. Nước sốt có cá cơm
+
+  - en: Meat toppings touching yours, because everything is made on one line
+    zh-TW: 肉類配料會碰到你的，因為全部在同一條檯面上製作
+    zh-CN: 肉类配料会碰到你的，因为全部在同一条台面上制作
+    es: Los ingredientes con carne pueden tocar los suyos, porque todo se prepara en una misma línea
+    vi: Nhân thịt có thể chạm vào phần của bạn, vì tất cả được làm trên cùng một quầy
+
+  - en: Cheese, if you avoid animal rennet. MOD only says "enzymes"
+    zh-TW: 起司，如果你不吃動物凝乳酶。MOD 只寫「酵素」
+    zh-CN: 奶酪，如果你不吃动物凝乳酶。MOD 只写“酶”
+    es: El queso, si evita el cuajo animal. MOD solo dice "enzimas"
+    vi: Phô mai, nếu bạn tránh men dịch vị động vật. MOD chỉ ghi là "enzyme"
+
+  - en: "For vegans: the cauliflower crust and the pesto, which contain dairy"
+    zh-TW: 純素者：花椰菜餅皮和青醬含奶
+    zh-CN: 纯素者：花椰菜饼底和青酱含奶
+    es: "Para veganos: la masa de coliflor y el pesto, que llevan lácteos"
+    vi: "Với người ăn thuần chay: đế bông cải trắng và sốt pesto có sữa"
+
+  - en: Veg Out pizza
+    zh-TW: 蔬菜總匯披薩
+    zh-CN: 蔬菜总汇披萨
+    es: Pizza de verduras Veg Out
+    vi: Pizza rau củ Veg Out
+
+  - en: MOD-gherita pizza
+    zh-TW: MOD 瑪格麗特披薩
+    zh-CN: MOD 玛格丽特披萨
+    es: Pizza margarita de MOD
+    vi: Pizza margherita của MOD
+
+  - en: Perfect Pesto pizza
+    zh-TW: 青醬披薩
+    zh-CN: 青酱披萨
+    es: Pizza de pesto
+    vi: Pizza sốt pesto
+
+  - en: Maddy's Favorite cheese pizza
+    zh-TW: Maddy 最愛的起司披薩
+    zh-CN: Maddy 最爱的奶酪披萨
+    es: Pizza de queso Maddy's Favorite
+    vi: Pizza phô mai Maddy's Favorite
+
+  - en: Build-your-own pizza
+    zh-TW: 自選披薩
+    zh-CN: 自选披萨
+    es: Pizza a su gusto
+    vi: Pizza tự chọn
+
+  - en: If you are vegan, tomato sauce, plant-based cheese, and plant-based sausage
+    zh-TW: 如果你吃純素，選番茄醬、植物起司和植物香腸
+    zh-CN: 如果你吃纯素，选番茄酱、植物奶酪和植物香肠
+    es: Si es vegano, salsa de tomate, queso vegetal y salchicha vegetal
+    vi: Nếu ăn thuần chay, chọn sốt cà chua, phô mai thực vật và xúc xích thực vật
+
+  - en: Mediterranean salad
+    zh-TW: 地中海沙拉
+    zh-CN: 地中海沙拉
+    es: Ensalada mediterránea
+    vi: Salad Địa Trung Hải
+
+  - en: No feta if you are vegan
+    zh-TW: 如果你吃純素，不要菲達起司
+    zh-CN: 如果你吃纯素，不要菲达奶酪
+    es: Sin queso feta si es vegano
+    vi: Không lấy phô mai feta nếu bạn ăn thuần chay
+
+  - en: Veg Out has mushrooms, green peppers, onions, olives, and tomatoes. Perfect Pesto has artichokes, feta, arugula, and a fig glaze. The MOD-gherita is tomato, basil, and garlic.
+    zh-TW: Veg Out 有蘑菇、青椒、洋蔥、橄欖和番茄。Perfect Pesto 有朝鮮薊、菲達起司、芝麻葉和無花果醬。MOD-gherita 是番茄、羅勒和大蒜。
+    zh-CN: Veg Out 有蘑菇、青椒、洋葱、橄榄和番茄。Perfect Pesto 有洋蓟、菲达奶酪、芝麻菜和无花果酱。MOD-gherita 是番茄、罗勒和大蒜。
+    es: La Veg Out lleva champiñones, pimiento verde, cebolla, aceitunas y tomate. La Perfect Pesto lleva alcachofas, queso feta, arúgula y un glaseado de higo. La MOD-gherita es de tomate, albahaca y ajo.
+    vi: Veg Out có nấm, ớt chuông xanh, hành tây, ô liu và cà chua. Perfect Pesto có atisô, phô mai feta, rau arugula và sốt quả sung. MOD-gherita có cà chua, húng quế và tỏi.
+
+  - en: MOD doesn't label anything as vegetarian, so this list comes from its menu and ingredient pages.
+    zh-TW: MOD 沒有標示任何餐點是素食，所以這份清單來自它的菜單和成分頁。
+    zh-CN: MOD 没有标示任何餐点是素食，所以这份清单来自它的菜单和配料页。
+    es: MOD no marca nada como vegetariano, así que esta lista viene de su menú y sus páginas de ingredientes.
+    vi: MOD không ghi món nào là món chay, nên danh sách này dựa vào thực đơn và trang thành phần của họ.

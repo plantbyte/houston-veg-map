@@ -1,0 +1,95 @@
+---
+import LunchIdea from '../../components/LunchIdea.astro';
+import Outcome from '../../components/Outcome.astro';
+import PlaceList from '../../components/PlaceList.astro';
+import SearchForm from '../../components/SearchForm.astro';
+import StreetMap from '../../components/StreetMap.astro';
+import { textIn } from '../../i18n';
+import { LANGUAGES, languageAt } from '../../i18n/languages';
+import Layout from '../../layouts/Layout.astro';
+import { pagePath } from '../../lib/paths';
+
+export function getStaticPaths() {
+  return LANGUAGES.map(({ path }) => ({ params: { lang: path || undefined } }));
+}
+
+const language = languageAt(Astro.params.lang);
+const { list, map } = textIn(language);
+---
+
+<Layout isWide>
+  <SearchForm />
+  <div class="columns">
+    <div>
+      <LunchIdea />
+      <h1 id="list-title">{list.title}</h1>
+      <Outcome />
+      <PlaceList />
+    </div>
+    <div class="side-map"><StreetMap /></div>
+  </div>
+  <a class="pill to-map" href={pagePath(language, 'map/')} data-keeps-filters="true">{map.open}</a>
+</Layout>
+
+<script>
+  import { pageText } from '../../i18n/page-text';
+  import { findElement } from '../../scripts/dom';
+  import { LazyMap } from '../../scripts/lazy-map';
+  import { LunchIdeaStrip } from '../../scripts/lunch-idea';
+  import { showPlaces } from '../../scripts/place-list';
+  import { startSearch } from '../../scripts/search-form';
+
+  const text = pageText();
+  const title = findElement('#list-title', HTMLElement);
+  const lunchIdea = new LunchIdeaStrip(text);
+  const map = new LazyMap(text);
+
+  startSearch(text, (outcome, filters) => {
+    title.textContent = outcome.title;
+    lunchIdea.show(outcome, filters);
+    showPlaces(outcome, filters, text);
+    map.show(outcome);
+  });
+</script>
+
+<style>
+  h1 {
+    margin-top: 0.75rem;
+  }
+
+  .side-map {
+    display: none;
+  }
+
+  .to-map {
+    position: fixed;
+    z-index: 2;
+    bottom: 1rem;
+    left: 50%;
+    padding-inline: 1.5rem;
+    border-color: var(--page);
+    background: var(--text);
+    color: var(--page);
+    transform: translateX(-50%);
+  }
+
+  @media (min-width: 64rem) {
+    .columns {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 34rem);
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .side-map {
+      position: sticky;
+      top: 1rem;
+      display: block;
+      height: calc(100dvh - 2rem);
+    }
+
+    .to-map {
+      display: none;
+    }
+  }
+</style>

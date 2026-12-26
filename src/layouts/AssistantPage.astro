@@ -1,0 +1,45 @@
+---
+import NoAiTraining from '../components/NoAiTraining.astro';
+import { SITE_NAME } from '../config';
+import { aboutEn } from '../i18n/about/en';
+
+/** Plain text and links only, so that assistants that can't run scripts read all of it. */
+interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} | {SITE_NAME}</title>
+    <meta name="description" content={description} />
+    <NoAiTraining />
+  </head>
+  <body>
+    <main>
+      <h1>{title}</h1>
+      <slot />
+      <h2>{aboutEn.training.heading}</h2>
+      {aboutEn.training.paragraphs.map((paragraph) => <p>{paragraph}</p>)}
+    </main>
+  </body>
+</html>
+
+<style>
+  :root {
+    color-scheme: light dark;
+  }
+
+  body {
+    max-width: 48rem;
+    margin: 1rem auto;
+    padding-inline: 1rem;
+    font: 1rem/1.5 system-ui, sans-serif;
+  }
+</style>

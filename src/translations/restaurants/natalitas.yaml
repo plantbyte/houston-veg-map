@@ -1,0 +1,90 @@
+texts:
+  - en: A Tex-Mex restaurant with vegetable enchiladas, quesadillas, and fajitas. It costs less at lunch.
+    zh-TW: 德州墨西哥餐廳，有蔬菜安吉拉捲、墨西哥烤餅和鐵板蔬菜（fajitas）。午餐比較便宜。
+    zh-CN: 德州墨西哥餐厅，有蔬菜安吉拉卷、墨西哥烤饼和铁板蔬菜（fajitas）。午餐比较便宜。
+    es: Un restaurante Tex-Mex con enchiladas, quesadillas y fajitas de verduras. Al mediodía cuesta menos.
+    vi: Nhà hàng Tex-Mex có enchilada, quesadilla và fajita rau củ. Bữa trưa rẻ hơn.
+
+  - en: Beans and rice, which come with most plates. The menu doesn't mention lard, bacon, or broth, so ask
+    zh-TW: 豆子和飯，大部分餐點都會附。菜單沒有提到豬油、培根或肉湯，所以要問
+    zh-CN: 豆子和米饭，大部分餐点都会附。菜单没有提到猪油、培根或肉汤，所以要问
+    es: Los frijoles y el arroz, que vienen con casi todos los platos. El menú no menciona manteca, tocino ni caldo, así que pregunte
+    vi: Đậu và cơm, có kèm trong hầu hết các đĩa. Thực đơn không nhắc đến mỡ heo, thịt xông khói hay nước dùng, nên hãy hỏi
+
+  - en: Spinach enchiladas
+    zh-TW: 菠菜安吉拉捲
+    zh-CN: 菠菜安吉拉卷
+    es: Enchiladas de espinaca
+    vi: Enchilada rau bina
+
+  - en: Vegetable enchiladas
+    zh-TW: 蔬菜安吉拉捲
+    zh-CN: 蔬菜安吉拉卷
+    es: Enchiladas de verduras
+    vi: Enchilada rau củ
+
+  - en: Cheese enchiladas
+    zh-TW: 起司安吉拉捲
+    zh-CN: 奶酪安吉拉卷
+    es: Enchiladas de queso
+    vi: Enchilada phô mai
+
+  - en: Is the chili gravy made without meat?
+    zh-TW: 辣椒醬汁（chili gravy）裡沒有加肉嗎？
+    zh-CN: 辣椒酱汁（chili gravy）里没有加肉吗？
+    es: ¿La salsa "chili gravy" se prepara sin carne?
+    vi: Sốt chili gravy có được làm không có thịt không?
+
+  - en: Spinach or mushroom quesadillas
+    zh-TW: 菠菜或蘑菇墨西哥烤餅
+    zh-CN: 菠菜或蘑菇墨西哥烤饼
+    es: Quesadillas de espinaca o de champiñones
+    vi: Bánh quesadilla rau bina hoặc nấm
+
+  - en: Vegetable queso flameado
+    zh-TW: 蔬菜火焰起司（Queso flameado）
+    zh-CN: 蔬菜火焰奶酪（Queso flameado）
+    es: Queso flameado con verduras
+    vi: Phô mai nướng chảy queso flameado với rau củ
+
+  - en: Vegetable fajitas
+    zh-TW: 鐵板蔬菜（Fajitas）
+    zh-CN: 铁板蔬菜（Fajitas）
+    es: Fajitas de verduras
+    vi: Fajita rau củ
+
+  - en: Are the beans and the rice made without meat, lard, or broth?
+    zh-TW: 豆子和飯煮的時候沒有加肉、豬油或肉湯嗎？
+    zh-CN: 豆子和米饭煮的时候没有加肉、猪油或肉汤吗？
+    es: ¿Los frijoles y el arroz se preparan sin carne, manteca ni caldo?
+    vi: Đậu và cơm có được nấu không dùng thịt, mỡ heo hay nước dùng không?
+
+  - en: Chile con queso
+    zh-TW: 辣椒起司醬（Chile con queso）
+    zh-CN: 辣椒奶酪酱（Chile con queso）
+    es: Chile con queso
+    vi: Sốt phô mai ớt chile con queso
+
+  - en: Without taco meat, please
+    zh-TW: 請不要加塔可肉
+    zh-CN: 请不要加塔可肉
+    es: Sin carne para tacos, por favor
+    vi: Xin đừng cho thịt taco
+
+  - en: Guacamole salad
+    zh-TW: 酪梨醬沙拉
+    zh-CN: 牛油果酱沙拉
+    es: Ensalada de guacamole
+    vi: Salad sốt bơ guacamole
+
+  - en: The restaurant itself suggests the enchiladas with spinach, vegetables, or cheese, the quesadillas with spinach or mushrooms, and the queso flameado with vegetables.
+    zh-TW: 餐廳自己推薦的有：菠菜、蔬菜或起司安吉拉捲，菠菜或蘑菇墨西哥烤餅，還有蔬菜火焰起司。
+    zh-CN: 餐厅自己推荐的有：菠菜、蔬菜或奶酪安吉拉卷，菠菜或蘑菇墨西哥烤饼，还有蔬菜火焰奶酪。
+    es: El propio restaurante sugiere las enchiladas de espinaca, de verduras o de queso, las quesadillas de espinaca o de champiñones y el queso flameado con verduras.
+    vi: Chính nhà hàng gợi ý enchilada rau bina, rau củ hoặc phô mai, quesadilla rau bina hoặc nấm, và queso flameado với rau củ.
+
+  - en: It is open every day from 11 AM.
+    zh-TW: 每天上午 11:00 開門。
+    zh-CN: 每天上午 11:00 开门。
+    es: Abre todos los días desde las 11 a. m.
+    vi: Quán mở cửa mỗi ngày từ 11 giờ sáng.

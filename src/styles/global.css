@@ -1,0 +1,211 @@
+/*
+ * A white page with one green. Yellow only means "be careful": few options, or something to watch out for.
+ * The drawn plates bring the color, so everything around them stays quiet.
+ */
+:root {
+  color-scheme: light dark;
+
+  --green: #157a3e;
+  --green-hover: #0f6331;
+  --yellow: #ffc530;
+  --dark-ink: #1f2a25;
+
+  --page: light-dark(#ffffff, #171c19);
+  --soft: light-dark(#eef2ef, #262d29);
+  --text: light-dark(#1f2a25, #eef2ef);
+  --text-quiet: light-dark(#5b6660, #a9b5ae);
+  --text-green: light-dark(#157a3e, #7fd6a0);
+  --soft-green: light-dark(#e2f1e7, #1f3a2a);
+  --text-on-soft-green: light-dark(#0f5c2e, #a5e3bd);
+  --soft-yellow: light-dark(#fff1c9, #3a3115);
+  --line: light-dark(#e2e7e4, #333c37);
+  --field-line: light-dark(#758079, #7d8a83);
+
+  --touch-target: 2.75rem;
+  --fonts: 'Be Vietnam Pro', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans TC', system-ui, sans-serif;
+}
+
+/* The two kinds of Chinese draw many characters differently, so each needs its own fonts. */
+:lang(zh-CN) {
+  --fonts: 'Be Vietnam Pro', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+  font: 400 1rem / 1.5 var(--fonts);
+  overflow-wrap: break-word;
+}
+
+/* Keeps a Chinese name such as 滴水坊 on one line. Chinese sentences have no spaces, so they must break anywhere. */
+body:not(:lang(zh)),
+h1,
+h3 {
+  word-break: keep-all;
+}
+
+h1,
+h2,
+h3,
+p,
+ul {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 700;
+  line-height: 1.3;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: clamp(1.25rem, 1.1rem + 0.8vw, 1.75rem);
+}
+
+h2 {
+  font-size: 1.25rem;
+}
+
+p,
+li {
+  max-width: 65ch;
+}
+
+ul[role='list'] {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: var(--text-green);
+  text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--text-green);
+  outline-offset: 2px;
+}
+
+.quiet {
+  color: var(--text-quiet);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* A rounded button or link. */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  min-height: var(--touch-target);
+  padding: 0.25rem 1rem;
+  border: 1px solid transparent;
+  border-radius: 99rem;
+  background: var(--soft);
+  color: var(--text);
+  font: 600 0.9375rem / 1.3 var(--fonts);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.pill:hover {
+  border-color: var(--field-line);
+}
+
+.pill--main {
+  background: var(--green);
+  color: #ffffff;
+}
+
+.pill--main:hover {
+  border-color: transparent;
+  background: var(--green-hover);
+}
+
+/* What a place offers a vegetarian: all of it, enough, or not much. Also used by the card on the map. */
+.label {
+  display: inline-block;
+  padding: 0.0625rem 0.5625rem;
+  border-radius: 99rem;
+  background: var(--yellow);
+  color: var(--dark-ink);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.label--friendly {
+  background: var(--soft-green);
+  color: var(--text-on-soft-green);
+}
+
+.label--allVegetarian {
+  background: var(--green);
+  color: #ffffff;
+}
+
+.price {
+  font-weight: 600;
+}
+
+/* The drawings have their own colors, so the tile behind them only needs to be soft. */
+.plate {
+  display: block;
+  flex: none;
+  width: var(--plate-size, 4.25rem);
+  height: var(--plate-size, 4.25rem);
+  padding: calc(var(--plate-size, 4.25rem) * 0.07);
+  border-radius: calc(var(--plate-size, 4.25rem) * 0.22);
+  background: var(--plate-tile, var(--soft));
+}
+
+.plate--thali,
+.plate--dosa,
+.plate--pastry,
+.plate--southern,
+.plate--breakfast {
+  --plate-tile: light-dark(#ffe9cc, #45351d);
+}
+
+.plate--tacos,
+.plate--sandwich,
+.plate--salad,
+.plate--burger,
+.plate--plain {
+  --plate-tile: light-dark(#e4f1db, #2b3a24);
+}
+
+.plate--noodles,
+.plate--pho,
+.plate--mezze {
+  --plate-tile: light-dark(#dceaf3, #23343f);
+}
+
+.plate--hot-pot,
+.plate--ramen,
+.plate--pizza,
+.plate--pasta,
+.plate--rice,
+.plate--injera {
+  --plate-tile: light-dark(#fbe0d9, #44291f);
+}

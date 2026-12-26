@@ -1,0 +1,15 @@
+---
+import { textIn } from '../i18n';
+import { languageAt } from '../i18n/languages';
+import { describeLabel, findVerdict, type Menu } from '../lib/friendly';
+
+interface Props {
+  menu: Menu;
+}
+
+const { menu } = Astro.props;
+const verdict = findVerdict(menu);
+const label = describeLabel(verdict, menu.dishes, textIn(languageAt(Astro.params.lang)));
+---
+
+<span class={`label label--${verdict}`}>{label}</span>

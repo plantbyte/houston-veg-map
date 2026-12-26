@@ -1,0 +1,14 @@
+---
+import { withBase } from '../lib/paths';
+import type { PlateId } from '../lib/plates';
+
+interface Props {
+  id: PlateId;
+}
+
+const { id } = Astro.props;
+---
+
+<svg class:list={['plate', `plate--${id}`]} viewBox="0 0 100 100" aria-hidden="true">
+  <use href={withBase(`plates.svg#${id}`)}></use>
+</svg>

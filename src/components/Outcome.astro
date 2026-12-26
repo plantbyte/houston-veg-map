@@ -1,0 +1,40 @@
+---
+import { textIn } from '../i18n';
+import { languageAt } from '../i18n/languages';
+import { getAllPlaces } from '../lib/menus';
+
+const language = languageAt(Astro.params.lang);
+const { list, search } = textIn(language);
+const places = await getAllPlaces(language);
+---
+
+<p>
+  <span id="search-message" aria-live="polite">{list.showing(places.length)}</span>
+  <button id="show-farther" type="button" hidden></button>
+  <button id="clear-all" type="button" data-clear-filters hidden>{search.clear}</button>
+</p>
+
+<style>
+  p {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0 1rem;
+    max-width: none;
+    margin-block: 0.125rem 0.625rem;
+    font-size: 0.875rem;
+  }
+
+  button {
+    min-height: var(--touch-target);
+    margin-block: -0.625rem;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--text-green);
+    font: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+    cursor: pointer;
+  }
+</style>

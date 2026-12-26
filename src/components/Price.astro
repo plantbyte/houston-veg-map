@@ -1,0 +1,15 @@
+---
+import { textIn } from '../i18n';
+import { languageAt } from '../i18n/languages';
+import type { PriceLevel } from '../lib/price';
+
+interface Props {
+  level: PriceLevel;
+}
+
+const { level } = Astro.props;
+const { price } = textIn(languageAt(Astro.params.lang));
+---
+
+{/* A screen reader says what the signs mean, because it may skip them. */}
+<span class="price"><span aria-hidden="true">{level}</span><span class="visually-hidden">{price[level]}</span></span>
