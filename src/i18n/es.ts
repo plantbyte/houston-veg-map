@@ -7,6 +7,7 @@ export const es: SiteText = {
   layout: {
     skipToContent: 'Ir al contenido',
     mainMenu: 'Principal',
+    install: 'Añadir a inicio',
     map: 'Mapa',
     about: 'Acerca de',
     language: 'Idioma',

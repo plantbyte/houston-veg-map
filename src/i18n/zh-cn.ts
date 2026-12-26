@@ -7,6 +7,7 @@ export const zhCN: SiteText = {
   layout: {
     skipToContent: '跳到主要内容',
     mainMenu: '主菜单',
+    install: '添加到主屏幕',
     map: '地图',
     about: '关于',
     language: '语言',

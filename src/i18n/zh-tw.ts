@@ -7,6 +7,7 @@ export const zhTW: SiteText = {
   layout: {
     skipToContent: '跳到主要內容',
     mainMenu: '主選單',
+    install: '加到主畫面',
     map: '地圖',
     about: '關於',
     language: '語言',

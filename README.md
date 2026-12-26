@@ -220,9 +220,10 @@ Do this on your computer, or ask a coding agent such as Claude Code to follow th
 
 ## On the home screen of a phone
 
-Open the site in Chrome on Android, open the menu, and choose **Add to Home screen**. On an iPhone, use **Share** and
-**Add to Home Screen** in Safari. The icon opens the site like an app and searches around you, so the phone asks for your
-location the first time. It needs an internet connection.
+Open the site in Chrome on Android and tap **Add to home screen** at the bottom. Chrome offers it only after you have
+tapped the page and looked at it for about 30 seconds. You can also open Chrome's menu and choose **Add to Home
+screen**. On an iPhone, use **Share** and **Add to Home Screen** in Safari. The icon opens the site like an app and
+searches around you, so the phone asks for your location the first time. It needs an internet connection.
 
 After you change `public/favicon.svg`, run `node scripts/build-icons.mjs` to redraw the phone icons.
 

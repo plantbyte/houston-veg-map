@@ -9,6 +9,7 @@ export const en = {
   layout: {
     skipToContent: 'Skip to content',
     mainMenu: 'Main',
+    install: 'Add to home screen',
     map: 'Map',
     about: 'About',
     language: 'Language',

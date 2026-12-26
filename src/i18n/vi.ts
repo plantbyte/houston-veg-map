@@ -7,6 +7,7 @@ export const vi: SiteText = {
   layout: {
     skipToContent: 'Đến nội dung chính',
     mainMenu: 'Menu chính',
+    install: 'Thêm vào màn hình',
     map: 'Bản đồ',
     about: 'Giới thiệu',
     language: 'Ngôn ngữ',

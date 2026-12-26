@@ -14,7 +14,7 @@ export function getStaticPaths() {
 }
 
 const language = languageAt(Astro.params.lang);
-const { list, map } = textIn(language);
+const { layout, list, map } = textIn(language);
 ---
 
 <Layout isWide>
@@ -28,12 +28,16 @@ const { list, map } = textIn(language);
     </div>
     <div class="side-map"><StreetMap /></div>
   </div>
-  <a class="pill to-map" href={pagePath(language, 'map/')} data-keeps-filters="true">{map.open}</a>
+  <div class="bottom-buttons">
+    <a class="pill to-map" href={pagePath(language, 'map/')} data-keeps-filters="true">{map.open}</a>
+    <button id="install" class="pill" type="button" hidden>{layout.install}</button>
+  </div>
 </Layout>
 
 <script>
   import { pageText } from '../../i18n/page-text';
   import { findElement } from '../../scripts/dom';
+  import { connectInstallButton } from '../../scripts/install-button';
   import { LazyMap } from '../../scripts/lazy-map';
   import { LunchIdeaStrip } from '../../scripts/lunch-idea';
   import { showPlaces } from '../../scripts/place-list';
@@ -50,6 +54,7 @@ const { list, map } = textIn(language);
     showPlaces(outcome, filters, text);
     map.show(outcome);
   });
+  connectInstallButton();
 </script>
 
 <style>
@@ -61,16 +66,28 @@ const { list, map } = textIn(language);
     display: none;
   }
 
-  .to-map {
+  .bottom-buttons {
     position: fixed;
     z-index: 2;
     bottom: 1rem;
     left: 50%;
+    display: flex;
+    gap: 0.5rem;
+    white-space: nowrap;
+    transform: translateX(-50%);
+  }
+
+  .to-map {
     padding-inline: 1.5rem;
     border-color: var(--page);
     background: var(--text);
     color: var(--page);
-    transform: translateX(-50%);
+  }
+
+  #install {
+    border-color: var(--text-green);
+    background: var(--page);
+    color: var(--text-green);
   }
 
   @media (min-width: 64rem) {
@@ -88,7 +105,7 @@ const { list, map } = textIn(language);
       height: calc(100dvh - 2rem);
     }
 
-    .to-map {
+    .bottom-buttons {
       display: none;
     }
   }
